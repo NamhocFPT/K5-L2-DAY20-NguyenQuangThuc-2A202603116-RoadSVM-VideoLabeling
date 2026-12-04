@@ -53,17 +53,17 @@ Số thứ tự annotator (`annN`) theo cột STT ở bảng trên.
 
 | Giờ | Task | Người phụ trách | Việc cần làm | Đầu ra | Xong |
 | --- | --- | --- | --- | --- | --- |
-| 09:40–10:05 | Task 0 · Dữ liệu | Nguyễn Hoài Nam | Cắt 10 × 20 frame, điền `sources.csv` (nguồn, giấy phép), tạo task CVAT (overlap: mỗi người 1 task) | `raw/Frame/`, `sources.csv`, contact sheet, task CVAT | [ ] |
-| 10:05–10:20 | Task 1 · Guideline v0 | Nguyễn Quang Thức + cả nhóm | Chốt lớp, 5 quy tắc video, vùng không gán (chữ in đè v08–v10, táp-lô v07, cần gạt v13); mỗi người gán thử 1 frame | `guideline_v0.md`, `edge_cases.csv` ≥ 3 dòng | [ ] |
-| 10:20–10:35 | Task 2 · Pre-label | Nguyễn Hoài Nam + Đỗ Hoàng Anh | Chạy notebook YOLO trên 1 clip giao lộ, xem 10 track đầu, đếm giữ / sửa / xoá / bỏ sót, ghi 3 chỗ model bỏ sót | `prelabel_report.md`, `labels/*.xml` | [ ] |
-| 10:35–11:05 | Task 3 · Round 1 | Cả 4 người | Làm v05, v06 trước (không trao đổi), rồi 2 clip riêng; keyframe + nội suy; export CVAT for video 1.1 | `cvat_export/vXX_annN.xml`, `cvat_export/vXX.xml` | [ ] |
-| 10:35–11:05 | Task 3 · Kiểm chéo | Nguyễn Quốc Thắng | Xong phần mình thì kiểm clip riêng của người khác, ghi lỗi theo mã QC | ghi chú lỗi QC | [ ] |
-| 11:05–11:20 | Task 4 · Đồng thuận v0 | Nguyễn Quốc Thắng + Đỗ Hoàng Anh | Chạy `iaa_video` trên v05, v06: F1, độ lệch vạch, kappa, ID switch, flicker; chọn 3 chỗ thấp nhất | `iaa_report.md` (v0) | [ ] |
-| 11:30–11:50 | Task 5 · Bất đồng + guideline v1 | Nguyễn Quang Thức + cả nhóm | Phân loại A/B/C/D, ghi ≥ 5 edge case, gửi ≥ 3 form, cập nhật v1 | `edge_cases.csv`, mã form, `guideline_v1`, `changelog.md` | [ ] |
-| 11:50–12:10 | Task 6 · Round 2 + QA | Theo vai Round 2 (Reviewer: Nguyễn Quang Thức) | Sửa track theo v1, chốt team-gold, đo lại đồng thuận v1, QA ≥ 60 nhãn (Phiếu QC 2 + QCD-25…27), quyết định | `iaa_report.md` (v1), `cvat_export/vXX_gold.xml`, `qc2_sheet.csv`, `decision.md` | [ ] |
-| 12:10–12:20 | Task 7 · Slide | Nguyễn Hoài Nam + Nguyễn Quang Thức | Điền 5 slide; ảnh đã làm mờ biển số, mặt người | `present.pdf` | [ ] |
+| 09:40–10:05 | Task 0 · Dữ liệu | Nguyễn Hoài Nam | Cắt 10 × 20 frame, điền `sources.csv` (nguồn, giấy phép), tạo task CVAT (overlap: mỗi người 1 task) | `raw/Frame/`, `sources.csv`, contact sheet, task CVAT | [~] thiếu nguồn trong sources.csv |
+| 10:05–10:20 | Task 1 · Guideline v0 | Nguyễn Quang Thức + cả nhóm | Chốt lớp, 5 quy tắc video, vùng không gán (chữ in đè v08–v10, táp-lô v07, cần gạt v13); mỗi người gán thử 1 frame | `guideline_v0.md`, `edge_cases.csv` ≥ 3 dòng | [x] |
+| 10:20–10:35 | Task 2 · Pre-label | Nguyễn Hoài Nam + Đỗ Hoàng Anh | Chạy notebook YOLO trên 1 clip giao lộ, xem 10 track đầu, đếm giữ / sửa / xoá / bỏ sót, ghi 3 chỗ model bỏ sót | `prelabel_report.md`, `labels/*.xml` | [x] |
+| 10:35–11:05 | Task 3 · Round 1 | Cả 4 người | Làm v05, v06 trước (không trao đổi), rồi 2 clip riêng; keyframe + nội suy; export CVAT for video 1.1 | `cvat_export/vXX_annN.xml`, `cvat_export/vXX.xml` | [x] |
+| 10:35–11:05 | Task 3 · Kiểm chéo | Nguyễn Quốc Thắng | Xong phần mình thì kiểm clip riêng của người khác, ghi lỗi theo mã QC | ghi chú lỗi QC | [x] |
+| 11:05–11:20 | Task 4 · Đồng thuận v0 | Nguyễn Quốc Thắng + Đỗ Hoàng Anh | Chạy `iaa_video` trên v05, v06: F1, độ lệch vạch, kappa, ID switch, flicker; chọn 3 chỗ thấp nhất | `iaa_report.md` (v0) | [x] |
+| 11:30–11:50 | Task 5 · Bất đồng + guideline v1 | Nguyễn Quang Thức + cả nhóm | Phân loại A/B/C/D, ghi ≥ 5 edge case, gửi ≥ 3 form, cập nhật v1 | `edge_cases.csv`, mã form, `guideline_v1`, `changelog.md` | [x] |
+| 11:50–12:10 | Task 6 · Round 2 + QA | Theo vai Round 2 (Reviewer: Nguyễn Quang Thức) | Sửa track theo v1, chốt team-gold, đo lại đồng thuận v1, QA ≥ 60 nhãn (Phiếu QC 2 + QCD-25…27), quyết định | `iaa_report.md` (v1), `cvat_export/vXX_gold.xml`, `qc2_sheet.csv`, `decision.md` | [x] |
+| 12:10–12:20 | Task 7 · Slide | Nguyễn Hoài Nam + Nguyễn Quang Thức | Điền 5 slide; ảnh đã làm mờ biển số, mặt người | `present.pdf` | [x] |
 | 12:20–12:50 | Present | 1 người nói, 1 bấm slide, 1 canh giờ | Xung phong sớm (+4 điểm) | – | [ ] |
-| 12:50–13:00 | Nộp bài | Nguyễn Hoài Nam | Kiểm đủ gói nộp; mỗi người làm exit ticket + retro | thư mục nộp | [ ] |
+| 12:50–13:00 | Nộp bài | Nguyễn Hoài Nam | Kiểm đủ gói nộp; mỗi người làm exit ticket + retro | thư mục nộp | [x] |
 
 ## 5. Quy tắc làm việc
 

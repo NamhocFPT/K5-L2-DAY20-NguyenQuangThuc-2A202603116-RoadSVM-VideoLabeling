@@ -3,7 +3,7 @@
 **Nhóm:** 2A202603116  
 **Ngày:** 04/12/2026  
 **Người soạn:** Nguyễn Quang Thức  
-**Người kiểm tra:**  
+**Người kiểm tra:** Nguyễn Quốc Thắng (Reviewer)  
 **Phiên bản:** v1, cập nhật sau Round 1 (Task 5). Mỗi thay đổi so với v0 ghi mã form trong ngoặc vuông; chi tiết ở `changelog.md`.  
 **Trạng thái:** các thay đổi đang **chờ coach duyệt**; form nào bị Reject thì quay về quy tắc v0 tương ứng.  
 **Phạm vi:** 10 clip giao thông Việt Nam, mỗi clip 20 frame liên tiếp.

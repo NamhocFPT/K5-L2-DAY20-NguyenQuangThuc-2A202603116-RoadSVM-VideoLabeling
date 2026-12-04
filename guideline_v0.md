@@ -3,7 +3,7 @@
 **Nhóm:** 2A202603116  
 **Ngày:** 04/12/2026  
 **Người soạn:** Nguyễn Quang Thức  
-**Người kiểm tra:**  
+**Người kiểm tra:** Nguyễn Quốc Thắng (Reviewer)  
 **Phạm vi:** 10 clip giao thông Việt Nam, mỗi clip 20 frame liên tiếp.
 
 ## 1. Các lớp nhãn theo đề bài
@@ -99,6 +99,6 @@ Mỗi ca phải ghi: **clip, frame, mô tả, cách gán của từng người v
 
 Sau Round 1, nhóm kiểm tra ID switch, flicker, độ giật hình vẽ và thời điểm bắt đầu/kết thúc track. Mọi thay đổi guideline phải gửi qua form đề xuất sửa guideline và ghi mã form vào `guideline_v1`/`changelog`.
 
-**Người soạn:** …  
-**Người kiểm tra:** …  
+**Người soạn:** Nguyễn Quang Thức  
+**Người kiểm tra:** Nguyễn Quốc Thắng  
 **Mã thay đổi:** Chưa có — bản v0.
