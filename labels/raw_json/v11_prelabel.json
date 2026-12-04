@@ -1,0 +1,442 @@
+{
+  "schema": "day20.raw-prelabel.v1",
+  "clip_id": "v11",
+  "source_file": "v11_prelabel.xml",
+  "source_format": "CVAT for images/video 1.1 image-shape XML",
+  "frame_count": 20,
+  "frames": [
+    {
+      "frame_index": 0,
+      "frame_name": "v11_frame00.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 1,
+      "frame_name": "v11_frame01.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 1132.69,
+            "y1": 459.63,
+            "x2": 1147.65,
+            "y2": 476.29
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 2,
+      "frame_name": "v11_frame02.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "frame_name": "v11_frame03.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 4,
+      "frame_name": "v11_frame04.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 5,
+      "frame_name": "v11_frame05.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 6,
+      "frame_name": "v11_frame06.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 7,
+      "frame_name": "v11_frame07.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 8,
+      "frame_name": "v11_frame08.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 543.62,
+            "y1": 444.92,
+            "x2": 578.63,
+            "y2": 484.65
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 9,
+      "frame_name": "v11_frame09.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 733.47,
+            "y1": 449.02,
+            "x2": 751.82,
+            "y2": 471.95
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        },
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 526.76,
+            "y1": 438.53,
+            "x2": 571.74,
+            "y2": 487.11
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 10,
+      "frame_name": "v11_frame10.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 11,
+      "frame_name": "v11_frame11.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 12,
+      "frame_name": "v11_frame12.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 13,
+      "frame_name": "v11_frame13.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 14,
+      "frame_name": "v11_frame14.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 15,
+      "frame_name": "v11_frame15.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 16,
+      "frame_name": "v11_frame16.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 17,
+      "frame_name": "v11_frame17.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 18,
+      "frame_name": "v11_frame18.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 768.43,
+            "y1": 449.2,
+            "x2": 790.57,
+            "y2": 471.56
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 19,
+      "frame_name": "v11_frame19.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    }
+  ]
+}

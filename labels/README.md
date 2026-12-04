@@ -20,3 +20,15 @@ Các file XML được xuất theo định dạng CVAT for video 1.1 để impor
 - v05: 1 `traffic_light`, 1 `crosswalk`, 2 `lane`, 1 `drivable`. Chưa có `traffic_sign`.
 - v06: 1 `traffic_light`, 5 `traffic_sign`, 1 `crosswalk`, 1 `lane` (vàng đôi), 1 `drivable`.
 - Trong `prelabel_report.md` mỗi người đếm giữ / sửa / xoá / bỏ sót so với file này.
+
+## Raw JSON
+
+Thư mục `raw_json/` chứa bản JSON dễ đọc của cùng các nhãn:
+
+```text
+labels/raw_json/v05_prelabel.json
+labels/raw_json/v06_prelabel.json
+...
+```
+
+Schema `day20.raw-prelabel.v1` gồm `clip_id`, `frame_count`, danh sách `frames` và các `annotations`. Mỗi annotation có `label`, `shape: bbox`, tọa độ `x1/y1/x2/y2`, `occluded`, `source` và `confidence`.

@@ -1,0 +1,429 @@
+{
+  "schema": "day20.raw-prelabel.v1",
+  "clip_id": "v05",
+  "source_file": "v05_prelabel.xml",
+  "source_format": "CVAT for images/video 1.1 image-shape XML",
+  "frame_count": 20,
+  "frames": [
+    {
+      "frame_index": 0,
+      "frame_name": "v05_frame00.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 429.58,
+            "y1": 81.58,
+            "x2": 458.64,
+            "y2": 159.07
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 1,
+      "frame_name": "v05_frame01.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 393.8,
+            "y1": 25.92,
+            "x2": 426.14,
+            "y2": 112.44
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 2,
+      "frame_name": "v05_frame02.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "frame_name": "v05_frame03.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "traffic_light",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 436.58,
+            "y1": 191.17,
+            "x2": 550.34,
+            "y2": 416.45
+          },
+          "occluded": false,
+          "source": "auto",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 4,
+      "frame_name": "v05_frame04.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 5,
+      "frame_name": "v05_frame05.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 6,
+      "frame_name": "v05_frame06.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 7,
+      "frame_name": "v05_frame07.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 8,
+      "frame_name": "v05_frame08.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 9,
+      "frame_name": "v05_frame09.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 10,
+      "frame_name": "v05_frame10.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 11,
+      "frame_name": "v05_frame11.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 12,
+      "frame_name": "v05_frame12.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 13,
+      "frame_name": "v05_frame13.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 14,
+      "frame_name": "v05_frame14.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 15,
+      "frame_name": "v05_frame15.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 16,
+      "frame_name": "v05_frame16.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 17,
+      "frame_name": "v05_frame17.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 18,
+      "frame_name": "v05_frame18.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "frame_index": 19,
+      "frame_name": "v05_frame19.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "label": "",
+          "shape": "bbox",
+          "bbox": {
+            "x1": 0.0,
+            "y1": 0.0,
+            "x2": 0.0,
+            "y2": 0.0
+          },
+          "occluded": false,
+          "source": "",
+          "confidence": null
+        }
+      ]
+    }
+  ]
+}
