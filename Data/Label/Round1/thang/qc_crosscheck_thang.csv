@@ -1,0 +1,10 @@
+clip,annotator,track_id,label,frames,ma_QC,muc,mo_ta,de_xuat,loai
+v13,dohoanganh,9,road_curb,0-19,ngoai_guideline_v0,chinh,"Gán lớp road_curb nhưng guideline_v0 chỉ cho 5 lớp (drivable, lane, traffic_light, traffic_sign, crosswalk)",Xoá track hoặc gửi form đề xuất thêm road_curb vào v1,A
+v14,dohoanganh,6,road_curb,0-4,ngoai_guideline_v0,chinh,Gán lớp road_curb ngoài guideline_v0,Xoá track hoặc gửi form đề xuất thêm road_curb vào v1,A
+v13,dohoanganh,8,drivable,0-19,QCV-24,chinh,"occluded=0 ở cả 20 frame dù vùng xe chạy bị ô tô che (f0, f12–f19) và cần gạt nước che (f5)",Bật occluded ở các frame bị che,A
+v14,dohoanganh,5,drivable,0-19,QCV-24,chinh,"occluded=0 ở cả 20 frame; polygon khoét quanh xe máy (f12–f19) thay vì giữ vùng bị che và bật occluded",Giữ vùng bị xe che trong polygon + bật occluded,A
+v14,dohoanganh,1,traffic_light,0-19,nghi_van,–,"Box [866,420,880,442] nằm ngay dưới đèn đỏ #0 cùng cột đèn, sáng xanh cùng lúc với đỏ; có thể là bảng đếm ngược / đèn phụ chứ không phải đèn tín hiệu",Đưa vào edge_cases: quy tắc cho đèn đếm ngược và đèn mũi tên,B
+v14,dohoanganh,"0-4",traffic_light/lane/drivable,0-19,–,OK,"Màu đèn #0 đỏ (hue 165), #1 xanh (hue 82) khớp pixel; 2 lane màu white khớp (độ bão hoà thấp); không flicker, không ID switch",–,–
+v13,dohoanganh,2,traffic_sign,0-1,–,OK,"Track ngắn 2 frame nhưng đúng: biển đi ra khỏi mép phải ở f1 (QCV-24 đạt)",–,–
+v13,dohoanganh,0-7,traffic_sign,0-19,–,OK,"8 biển, nhóm biển hợp lý (chỉ dẫn xanh, cấm đỏ, phụ), thuộc tính không đổi trong track",–,–
+,,,,,,,"Tổng kiểm: 17 track / 228 nhãn-frame (v13: 112, v14: 116). Lỗi chính: 4 track. Chưa kiểm được v07, v08 (Quang Thức), v09, v10 (Hoài Nam) vì chưa nộp.",,
