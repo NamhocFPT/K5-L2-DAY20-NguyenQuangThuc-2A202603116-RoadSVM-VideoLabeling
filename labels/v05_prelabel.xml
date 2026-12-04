@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="v05_frame00.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="429.58" ytl="81.58" xbr="458.64" ybr="159.07" occluded="0" source="auto" />
+  </image>
+  <image id="1" name="v05_frame01.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="393.80" ytl="25.92" xbr="426.14" ybr="112.44" occluded="0" source="auto" />
+  </image>
+  <image id="2" name="v05_frame02.jpg" width="1280" height="720" />
+  <image id="3" name="v05_frame03.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="436.58" ytl="191.17" xbr="550.34" ybr="416.45" occluded="0" source="auto" />
+  </image>
+  <image id="4" name="v05_frame04.jpg" width="1280" height="720" />
+  <image id="5" name="v05_frame05.jpg" width="1280" height="720" />
+  <image id="6" name="v05_frame06.jpg" width="1280" height="720" />
+  <image id="7" name="v05_frame07.jpg" width="1280" height="720" />
+  <image id="8" name="v05_frame08.jpg" width="1280" height="720" />
+  <image id="9" name="v05_frame09.jpg" width="1280" height="720" />
+  <image id="10" name="v05_frame10.jpg" width="1280" height="720" />
+  <image id="11" name="v05_frame11.jpg" width="1280" height="720" />
+  <image id="12" name="v05_frame12.jpg" width="1280" height="720" />
+  <image id="13" name="v05_frame13.jpg" width="1280" height="720" />
+  <image id="14" name="v05_frame14.jpg" width="1280" height="720" />
+  <image id="15" name="v05_frame15.jpg" width="1280" height="720" />
+  <image id="16" name="v05_frame16.jpg" width="1280" height="720" />
+  <image id="17" name="v05_frame17.jpg" width="1280" height="720" />
+  <image id="18" name="v05_frame18.jpg" width="1280" height="720" />
+  <image id="19" name="v05_frame19.jpg" width="1280" height="720" />
+</annotations>

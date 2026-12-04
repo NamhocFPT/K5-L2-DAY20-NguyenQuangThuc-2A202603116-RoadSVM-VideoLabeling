@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="v06_frame00.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1024.17" ytl="109.45" xbr="1144.90" ybr="143.80" occluded="0" source="auto" />
+  </image>
+  <image id="1" name="v06_frame01.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1034.49" ytl="100.32" xbr="1163.16" ybr="139.66" occluded="0" source="auto" />
+  </image>
+  <image id="2" name="v06_frame02.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1036.51" ytl="89.52" xbr="1182.39" ybr="139.10" occluded="0" source="auto" />
+  </image>
+  <image id="3" name="v06_frame03.jpg" width="1280" height="720" />
+  <image id="4" name="v06_frame04.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1064.54" ytl="61.14" xbr="1218.18" ybr="113.96" occluded="0" source="auto" />
+  </image>
+  <image id="5" name="v06_frame05.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="354.17" ytl="361.83" xbr="371.51" ybr="388.91" occluded="0" source="auto" />
+  </image>
+  <image id="6" name="v06_frame06.jpg" width="1280" height="720" />
+  <image id="7" name="v06_frame07.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1095.25" ytl="2.88" xbr="1279.09" ybr="86.82" occluded="0" source="auto" />
+  </image>
+  <image id="8" name="v06_frame08.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1119.98" ytl="346.46" xbr="1140.13" ybr="396.11" occluded="0" source="auto" />
+  </image>
+  <image id="9" name="v06_frame09.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="323.19" ytl="352.54" xbr="344.62" ybr="383.79" occluded="0" source="auto" />
+  </image>
+  <image id="10" name="v06_frame10.jpg" width="1280" height="720" />
+  <image id="11" name="v06_frame11.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="307.54" ytl="354.33" xbr="329.36" ybr="387.28" occluded="0" source="auto" />
+  </image>
+  <image id="12" name="v06_frame12.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="36.41" ytl="363.25" xbr="61.29" ybr="430.29" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="298.23" ytl="355.11" xbr="316.45" ybr="389.83" occluded="0" source="auto" />
+  </image>
+  <image id="13" name="v06_frame13.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1148.25" ytl="346.12" xbr="1172.35" ybr="399.06" occluded="0" source="auto" />
+  </image>
+  <image id="14" name="v06_frame14.jpg" width="1280" height="720" />
+  <image id="15" name="v06_frame15.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1173.83" ytl="343.88" xbr="1200.89" ybr="399.66" occluded="0" source="auto" />
+  </image>
+  <image id="16" name="v06_frame16.jpg" width="1280" height="720" />
+  <image id="17" name="v06_frame17.jpg" width="1280" height="720" />
+  <image id="18" name="v06_frame18.jpg" width="1280" height="720" />
+  <image id="19" name="v06_frame19.jpg" width="1280" height="720" />
+</annotations>
