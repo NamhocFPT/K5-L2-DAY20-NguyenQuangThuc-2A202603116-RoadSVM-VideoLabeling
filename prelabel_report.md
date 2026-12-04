@@ -35,38 +35,66 @@ YOLO COCO mặc định chưa được huấn luyện cho các lớp `lane`, `ro
 
 ## 2. Kết quả kiểm tra pre-label
 
-Đếm theo track (5 lớp của v0), so bản model với bản nộp Round 1:
+Ba nguồn pre-label, mỗi người đếm so với đúng file mình đã import:
 
-- `accept`: giữ nguyên.
-- `edit`: đúng vật nhưng sửa hình, keyframe, thuộc tính hoặc nối track bị tách.
-- `delete`: model nhận nhầm, nhãn thừa, hoặc track bị gộp vào track khác.
-- `missed`: model bỏ sót, phải vẽ thêm.
+| Ký hiệu | File | Định dạng | Nội dung |
+|---|---|---|---|
+| **A** | `labels/v05_prelabel_tracks.xml`, `labels/v06_prelabel_tracks.xml` | track (CVAT for video) | Pre-label chung cho 2 clip overlap: v05 5 track, v06 9 track |
+| **B** | `labels/vXX_prelabel.xml` (YOLO11n, Thức) | ảnh, không có ID | Chỉ box `traffic_light`: v08 53, v09 39, v13 14 nhãn-frame; v07, v10, v14 trống |
+| **C** | Ghép 4 model (mục 1b, Thắng) | track | Đủ 5 lớp |
 
-| Clip | Người kiểm | Track model | Accept | Edit | Delete | Missed | Track nộp | Ghi chú |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| `v05` | Thắng | 27 | 9 | 5 | 13 | 0 | 14 | 6/12 biển là sai (kiosk, hộp đèn taxi, biển trạm xe đạp); chữ BUS ONLY bị nhận là vạch |
-| `v06` | Thắng | 18 | 12 | 1 | 5 | 1 | 14 | Biển cấm đỗ bị nhận là đèn; vạch vàng đôi bị nhận là `road_text` |
-| `v11` | Thắng | 13 | 1 | 5 | 7 | 1 | 7 | Đêm: mỗi đoạn vạch đứt tách thành 1 track; đèn hậu xe bị nhận là đèn |
-| `v12` | Thắng | 1 | 0 | 1 | 0 | 0 | 1 | `drivable` khoét quanh xe máy; lấp lại và bật `occluded` |
-| **Tổng (4 clip)** | | **59** | **22 (37 %)** | **12 (20 %)** | **25 (42 %)** | **2** | **36** | |
-| `v07` | Thức | | | | | | | |
-| `v08` | Thức | | | | | | | |
-| `v09` | Nam | | | | | | | |
-| `v10` | Nam | | | | | | | |
-| `v13` | Hoàng Anh | | | | | | | |
-| `v14` | Hoàng Anh | | | | | | | |
+Cách đếm (script so bản pre-label với file nộp Round 1, cùng lớp, cùng frame):
+
+- `accept` (giữ): khớp IoU ≥ 0,9, cùng khoảng frame (±1) và cùng thuộc tính có sẵn trong pre-label.
+- `edit` (sửa): cùng vật (IoU ≥ 0,5; vạch: dải 20 px, IoU ≥ 0,3) nhưng sửa hình, khoảng frame hoặc thuộc tính, kể cả nối track bị tách.
+- `delete` (xoá): không khớp vật nào trong bản nộp, hoặc bị gộp vào track khác.
+- `missed` (bỏ sót): có trong bản nộp nhưng pre-label không có.
+- Nguồn **B** không có ID nên đếm theo **nhãn-frame** (mỗi box ở mỗi frame tính 1). Nguồn **A**, **C** đếm theo **track**. File nộp dạng ảnh (Thức) được nối thành track bằng IoU và khoảng cách tâm trước khi đếm.
+
+> Số liệu tự động, lead chốt lại trước khi nộp. Dòng của Thắng (nguồn C) đếm tay theo nhật ký sửa trong `Data/Label/Round1/thang/round1_edits_thang.md`.
+
+| Clip | Người kiểm | Nguồn | Đơn vị | Pre-label | Accept | Edit | Delete | Missed | Bản nộp | Ghi chú |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| `v05` | Thắng | C | track | 27 | 9 | 5 | 13 | 0 | 14 | 6/12 biển là sai (kiosk, hộp đèn taxi, biển trạm xe đạp); chữ BUS ONLY bị nhận là vạch |
+| `v05` | Hoàng Anh | A | track | 5 | 1 | 4 | 0 | 0 | 5 | |
+| `v05` | Thức | A | track | 5 | 0 | 4 | 1 | 3 | 7 | File nộp dạng ảnh |
+| `v05` | Nam | A | track | 5 | 0 | 5 | 0 | 4 | 9 | Thêm đèn nhỏ ở xa |
+| `v06` | Thắng | C | track | 18 | 12 | 1 | 5 | 1 | 14 | Biển cấm đỗ bị nhận là đèn; vạch vàng đôi bị nhận là `road_text` |
+| `v06` | Hoàng Anh | A | track | 9 | 4 | 5 | 0 | 2 | 11 | |
+| `v06` | Thức | A | track | 9 | 0 | 7 | 2 | 14 | 21 | File nộp dạng ảnh; gán từng bóng đèn, từng biển |
+| `v06` | Nam | A | track | 9 | 0 | 3 | 6 | 7 | 10 | Không gán biển |
+| `v07` | Thức | B | nhãn-frame | 0 | 0 | 0 | 0 | 80 | 80 | YOLO không ra box nào; gán tay toàn bộ |
+| `v08` | Thức | B | nhãn-frame | 53 | 3 | 44 | 6 | 208 | 255 | Phần lớn box đèn được chỉnh lại khung |
+| `v09` | Nam | B | nhãn-frame | 39 | 8 | 29 | 2 | 232 | 269 | |
+| `v10` | Nam | B | nhãn-frame | 0 | 0 | 0 | 0 | 164 | 164 | YOLO không ra box nào |
+| `v11` | Thắng | C | track | 13 | 1 | 5 | 7 | 1 | 7 | Đêm: mỗi đoạn vạch đứt tách 1 track; đèn hậu xe bị nhận là đèn |
+| `v12` | Thắng | C | track | 1 | 0 | 1 | 0 | 0 | 1 | `drivable` khoét quanh xe máy; lấp lại, bật `occluded` |
+| `v13` | Hoàng Anh | B | nhãn-frame | 14 | 0 | 0 | 14 | 92 | 92 | Cả 14 box đèn YOLO bị xoá (đêm mưa); HA xác nhận lý do |
+| `v14` | Hoàng Anh | B | nhãn-frame | 0 | 0 | 0 | 0 | 111 | 111 | YOLO không ra box nào |
+
+**Tổng hợp theo nguồn:**
+
+| Nguồn | Đơn vị | Pre-label | Accept | Edit | Delete | Missed |
+|---|---|---:|---:|---:|---:|---:|
+| A (chung, 2 clip × 3 người) | track | 42 | 5 (12 %) | 28 (67 %) | 9 (21 %) | 30 |
+| B (YOLO11n, 6 clip) | nhãn-frame | 106 | 11 (10 %) | 73 (69 %) | 22 (21 %) | 887 |
+| C (ghép 4 model, 4 clip) | track | 59 | 22 (37 %) | 12 (20 %) | 25 (42 %) | 2 |
+
+Nhận xét: YOLO11n (COCO) chỉ phủ đèn nên gần như mọi nhãn ở nguồn B phải gán tay (887 nhãn-frame bỏ sót). Bản ghép 4 model phủ đủ 5 lớp, bỏ sót rất ít (2 track) nhưng có nhiều nhãn thừa (42 % bị xoá), chủ yếu là biển và đèn nhận nhầm.
 
 ## 3. ID switch trước khi sửa
 
-Cách kiểm: `tools/prelabel/review.py` (nhảy ngang > 15 % chiều rộng ảnh, bbox đổi > 2 lần) + xem ảnh vẽ track; đếm số chỗ một vật bị tách thành nhiều ID hoặc hai vật dùng chung một ID.
+Cách kiểm: đếm số chỗ một vật bị tách thành nhiều track trong pre-label (hoặc hai vật dùng chung một track), so với bản nộp. Nguồn C kiểm thêm bằng `tools/prelabel/review.py` (nhảy ngang > 15 % chiều rộng ảnh, bbox đổi > 2 lần) và xem ảnh vẽ track.
 
-| Clip | Số ID switch | Ghi chú |
-|---|---:|---|
-| `v05` | 4 | Vạch trái tách ID khi taxi che f4–7; vạch phải nhảy sang vật khác ở f19 (464 px); đèn lớn và biển trắng tách ID khi ra mép trên |
-| `v06` | 1 | Đèn treo đếm ngược: từ f11 track bị gán sang đèn cột bên phải |
-| `v11` | 6 | 10 đoạn vạch đứt thuộc 4 vạch |
-| `v12` | 0 | |
-| `v07`–`v10`, `v13`, `v14` | | Người gán điền |
+| Clip | Nguồn | Số ID switch | Ghi chú |
+|---|---|---:|---|
+| `v05` | A | 0 | So với bản nộp của Hoàng Anh, Nam |
+| `v05` | C | 4 | Vạch trái tách ID khi taxi che f4–7; vạch phải nhảy sang vật khác ở f19 (464 px); đèn lớn và biển trắng tách ID khi ra mép trên |
+| `v06` | A | 0 | So với bản nộp của Hoàng Anh, Nam |
+| `v06` | C | 1 | Đèn treo đếm ngược: từ f11 track bị gán sang đèn cột bên phải |
+| `v11` | C | 6 | 10 đoạn vạch đứt thuộc 4 vạch |
+| `v12` | C | 0 | |
+| `v07`–`v10`, `v13`, `v14` | B | – | Pre-label dạng ảnh, không có ID nên không đếm được |
 
 ## 4. Ba trường hợp model bỏ sót / sai nhiều nhất
 
