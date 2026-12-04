@@ -2,15 +2,22 @@ clip,annotator,track_id,label,frames,ma_QC,muc,mo_ta,de_xuat,loai
 v13,dohoanganh,9,road_curb,0-19,ngoai_guideline_v0,chinh,"Gán lớp road_curb nhưng guideline_v0 chỉ cho 5 lớp (drivable, lane, traffic_light, traffic_sign, crosswalk)",Xoá track hoặc gửi form đề xuất thêm road_curb vào v1,A
 v14,dohoanganh,6,road_curb,0-4,ngoai_guideline_v0,chinh,Gán lớp road_curb ngoài guideline_v0,Xoá track hoặc gửi form đề xuất thêm road_curb vào v1,A
 v13,dohoanganh,8,drivable,0-19,QCV-24,chinh,"occluded=0 ở cả 20 frame dù vùng xe chạy bị ô tô che (f0, f12–f19) và cần gạt nước che (f5)",Bật occluded ở các frame bị che,A
-v14,dohoanganh,5,drivable,0-19,QCV-24,chinh,"occluded=0 ở cả 20 frame; polygon khoét quanh xe máy (f12–f19) thay vì giữ vùng bị che và bật occluded",Giữ vùng bị xe che trong polygon + bật occluded,A
+v14,dohoanganh,5,drivable,0-19,QCV-24,chinh,occluded=0 ở cả 20 frame; polygon khoét quanh xe máy (f12–f19) thay vì giữ vùng bị che và bật occluded,Giữ vùng bị xe che trong polygon + bật occluded,A
 v14,dohoanganh,1,traffic_light,0-19,nghi_van,–,"Box [866,420,880,442] nằm ngay dưới đèn đỏ #0 cùng cột đèn, sáng xanh cùng lúc với đỏ; có thể là bảng đếm ngược / đèn phụ chứ không phải đèn tín hiệu",Đưa vào edge_cases: quy tắc cho đèn đếm ngược và đèn mũi tên,B
-v14,dohoanganh,"0-4",traffic_light/lane/drivable,0-19,–,OK,"Màu đèn #0 đỏ (hue 165), #1 xanh (hue 82) khớp pixel; 2 lane màu white khớp (độ bão hoà thấp); không flicker, không ID switch",–,–
-v13,dohoanganh,2,traffic_sign,0-1,–,OK,"Track ngắn 2 frame nhưng đúng: biển đi ra khỏi mép phải ở f1 (QCV-24 đạt)",–,–
+v14,dohoanganh,0-4,traffic_light/lane/drivable,0-19,–,OK,"Màu đèn #0 đỏ (hue 165), #1 xanh (hue 82) khớp pixel; 2 lane màu white khớp (độ bão hoà thấp); không flicker, không ID switch",–,–
+v13,dohoanganh,2,traffic_sign,0-1,–,OK,Track ngắn 2 frame nhưng đúng: biển đi ra khỏi mép phải ở f1 (QCV-24 đạt),–,–
 v13,dohoanganh,0-7,traffic_sign,0-19,–,OK,"8 biển, nhóm biển hợp lý (chỉ dẫn xanh, cấm đỏ, phụ), thuộc tính không đổi trong track",–,–
 v07,nguyenquangthuc,(file dạng ảnh),lane,0-19,ngoai_guideline/QCV-21,chinh,"Hẻm không có vạch sơn nhưng mép đường trái được vẽ thành lane ở cả 20 frame; thiếu thuộc tính style, color",Xoá lane (hoặc đổi sang road_curb nếu v1 thêm lớp này),A
 v07,nguyenquangthuc,(file dạng ảnh),traffic_sign,0-19,cau_hinh_nhan,chinh,Thiếu thuộc tính group ở cả 40 box biển,Bổ sung group (unknown nếu không đọc được),A
 v07,nguyenquangthuc,(file dạng ảnh),drivable,0-19,QCV-24,chinh,"Polygon khoét bỏ vùng có xe máy và ô tô, occluded=0 ở 20 frame",Giữ vùng bị xe che trong polygon và bật occluded,A
-v08,nguyenquangthuc,(file dạng ảnh),traffic_light,0-19,QCV-22/thuoc_tinh,chinh,"Cả 102 box đèn ghi color=unknown dù f14 thấy rõ 3 đèn sáng xanh",Ghi đúng màu bóng đang sáng (xem CR-04),B
-v08,nguyenquangthuc,(file dạng ảnh),traffic_sign,~10-19,nghi_van,–,"Biển tên đường TATNALL được gán traffic_sign",Chờ quyết định edge case E08,B
+v08,nguyenquangthuc,(file dạng ảnh),traffic_light,0-19,QCV-22/thuoc_tinh,chinh,Cả 102 box đèn ghi color=unknown dù f14 thấy rõ 3 đèn sáng xanh,Ghi đúng màu bóng đang sáng (xem CR-04),B
+v08,nguyenquangthuc,(file dạng ảnh),traffic_sign,~10-19,nghi_van,–,Biển tên đường TATNALL được gán traffic_sign,Chờ quyết định edge case E08,B
 v07+v08,nguyenquangthuc,–,–,–,QCV-21,chinh,"Xuất dạng CVAT for images, không có <track> → không kiểm được ID, vòng đời track",Xuất lại CVAT for video 1.1,A
-,,,,,,,"Tổng kiểm: v13, v14 (17 track / 228 nhãn-frame) + v07, v08 (335 nhãn-frame). Lỗi chính: 4 track v13/v14; 5 lỗi chính v07/v08. Chưa kiểm được v09, v10 (Hoài Nam) vì chưa nộp.",,
+v09,nguyenhoainam,19 track đèn,traffic_light,0-19,QCV-22/thuoc_tinh,chinh,88/106 nhãn-frame ghi color=unknown dù f9–f15 thấy rõ đèn sáng xanh,Ghi đúng màu bóng đang sáng (xem CR-04),B
+v09,nguyenhoainam,13-16,lane,0-7,QCV-24,chinh,Vạch làn chỉ gán đến f7; f8–f19 vẫn thấy rõ vạch đứt trắng (bỏ sót 12 frame),Kéo dài track đến frame cuối còn thấy vạch,A
+v09,nguyenhoainam,18,crosswalk,0-8,QCV-24,chinh,Vạch qua đường phía trước ở f9–f15 (thấy rõ f12) chưa gán,Thêm track crosswalk,A
+v09,nguyenhoainam,17,drivable,0-19,QCV-23,chinh,"f0–f7 chỉ bao một phần mặt đường, f8–f19 bao toàn bộ (nhảy 222 px f7→f8); occluded=0 ở 20 frame",Thống nhất phạm vi theo CR-05; bật occluded khi bị xe che,B
+v09,nguyenhoainam,21,traffic_sign,0-17,nghi_van,–,Biển tên đường KING ST gán traffic_sign,Chờ quyết định edge case E08,B
+v09,nguyenhoainam,"25-27, 0, 1",traffic_sign/traffic_light,0,QCV-24,nhe,"5 track chỉ 1 frame ở f0 (biển, đèn sát mép phải); #27 giống bảng thông tin trạm xe buýt",Kiểm lại vật có thật sự ra khỏi hình ở f1; bỏ #27 nếu là bảng thông tin,A
+v09,nguyenhoainam,–,(mọi lớp),0-19,–,OK,"Không gán chữ in đè DS NEVADA, WILMINGTON DELAWARE; nhóm biển đúng giá trị của labels_v0; 0 lỗi cấu hình",–,–
+,,,,,,,"Tổng kiểm: v13, v14 (17 track / 228 nhãn-frame) + v07, v08 (335 nhãn-frame) + v09 (31 track / 269 nhãn-frame). Lỗi chính: 4 track v13/v14; 5 lỗi chính v07/v08; 4 lỗi chính v09.",,
