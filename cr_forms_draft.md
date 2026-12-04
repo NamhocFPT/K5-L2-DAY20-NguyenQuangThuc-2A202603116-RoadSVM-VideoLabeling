@@ -47,3 +47,19 @@ Người soạn: Nguyễn Quốc Thắng (Reviewer), dựa trên `iaa_report.md`
 - **proposed_rule:** `drivable` = **toàn bộ mặt đường mà xe chạy được về mặt vật lý** trong khung hình: gồm làn ngược chiều, nhánh giao lộ, vạch qua đường và vùng bị xe che (bật `occluded`). Không gồm vỉa hè, dải phân cách cứng, đảo giao thông có bó vỉa. Chiều được phép đi không tính vào lớp này; nếu cần, đề xuất lớp riêng `ego_lane` ở guideline sau.
 - **impact:** `drivable` ở v06: Thức và Nam mở rộng polygon ở 20 frame (2 track). Clip riêng cần kiểm lại: v07, v08 (Thức), v09 (Nam), v14 (giao lộ).
 
+
+## CR-2A202603116-06 · Kiểu vạch đổi dọc theo đường (vạch đứt chuyển thành vạch liền)
+- **team / proposer:** 2A202603116 / Nguyễn Hoài Nam
+- **evidence:** v10 f0–f19, vạch trái của làn ra cao tốc I-295: f0–f4 là vạch đứt, từ f5 đến mũi tách nhánh chuyển thành vạch liền. Edge case E15.
+- **current_rule:** "`lane` có thuộc tính `style` (solid / dashed / double_solid / solid_dashed / unknown), bất biến trong track." Guideline không nói phải làm gì khi một vạch sơn đổi kiểu dọc theo đường.
+- **problem:** Có hai cách làm, cách nào cũng không đúng hẳn với v0. Cách 1: giữ 1 track, chọn một `style` cho cả track (dashed hoặc solid), nên sai kiểu ở một đoạn frame. Cách 2: tách 2 track tại điểm đổi (v10 Round 1 làm theo cách này: track dashed f0–4, track solid f5–19), nên phát sinh ID switch khi đo IAA. Hai người làm khác nhau sẽ bị trừ F1 và kappa `lane.style` dù đều nhìn đúng vạch.
+- **proposed_rule:** Khi kiểu vạch đổi ở **phần vạch gần camera nhất** (mép dưới khung hình), **kết thúc track cũ ở frame cuối còn kiểu cũ và mở track mới** từ frame đầu có kiểu mới. Không đổi `style` giữa chừng trong một track và không chọn một kiểu cho cả hai đoạn. Phép đo IAA không tính ID switch tại điểm tách này nếu frame tách của hai người lệch nhau ≤ 1 frame.
+- **impact:** `lane` ở v10 (1 vạch đã tách thành 2 track, không cần sửa). Cần kiểm lại vạch ở lối ra/vào và mũi tách nhánh của v05, v09, v11. Ước lượng thay đổi ≤ 3 track.
+
+## CR-2A202603116-07 · Biển tên đường và bảng quảng cáo không gán `traffic_sign`
+- **team / proposer:** 2A202603116 / Nguyễn Hoài Nam
+- **evidence:** v08 f0–f19, biển tên đường TATNALL (chữ trắng nền xanh lá) treo trên cần đèn, Thức gán `traffic_sign` / `unknown`. v09 f0–f19, bảng quảng cáo "AVAILABLE" bên đường bị pre-label nhận là biển, đã xoá ở Round 1. Edge case E08.
+- **current_rule:** "Gán biển báo nhìn thấy rõ bằng bounding box, kèm `group` (prohibitory / warning / mandatory / informatory / auxiliary / unknown)." Guideline không định nghĩa thế nào là biển báo.
+- **problem:** Biển tên đường, biển hiệu cửa hàng và bảng quảng cáo có hình chữ nhật nền màu, giống biển chỉ dẫn. Có người gán (`informatory` hoặc `unknown`), có người bỏ qua, nên `traffic_sign` bị tính bỏ sót hoặc thừa và `group` bất đồng. Model pre-label cũng nhận nhầm bảng quảng cáo là biển.
+- **proposed_rule:** Chỉ gán `traffic_sign` cho **biển điều khiển giao thông**, gồm biển cấm, biển nguy hiểm/cảnh báo, biển hiệu lệnh, biển chỉ dẫn hướng đi/làn/lối ra, và biển phụ gắn dưới các biển này. **Không gán** biển tên đường, biển số nhà, biển hiệu cửa hàng, bảng quảng cáo, bảng điện tử thông tin. Trường hợp không chắc thì không gán và ghi vào edge-case log. (Guideline owner đối chiếu danh mục nhóm biển với QCVN 41 trước khi gửi.)
+- **impact:** `traffic_sign` ở v08: Thức xoá 1 track (TATNALL). Cần kiểm lại các clip có biển treo trên cần đèn hoặc biển hiệu ven đường: v06, v09, v13, v14. Ước lượng thay đổi 1–4 track.
