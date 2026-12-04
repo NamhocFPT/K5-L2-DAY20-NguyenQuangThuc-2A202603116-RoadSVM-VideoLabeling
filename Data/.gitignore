@@ -1,3 +1,5 @@
-*
-!.gitignore
-!README.md
+# Video gốc nặng (~100 MB) -> không đưa lên GitHub, để trên Drive nhóm
+Video/*
+!Video/.gitkeep
+
+# Frame và Label ĐƯỢC đưa lên để cả nhóm dùng chung
