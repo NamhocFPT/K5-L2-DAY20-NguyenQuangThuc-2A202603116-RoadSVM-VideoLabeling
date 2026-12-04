@@ -1,7 +1,9 @@
 # GUIDELINE V0 — ROAD/SVM VIDEO ANNOTATION
 
-**Nhóm:** …  
-**Ngày:** …  
+**Nhóm:** 2A202603116  
+**Ngày:** 04/12/2026  
+**Người soạn:** Nguyễn Quang Thức  
+**Người kiểm tra:**  
 **Phạm vi:** 10 clip giao thông Việt Nam, mỗi clip 20 frame liên tiếp.
 
 ## 1. Các lớp nhãn được chọn
