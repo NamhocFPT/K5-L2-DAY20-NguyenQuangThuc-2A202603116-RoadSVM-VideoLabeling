@@ -2,13 +2,13 @@
 
 ## Memo (5 dòng)
 
-1. **Nhóm:** 2A202603116 · **Guideline:** v1 (nhóm chốt áp dụng; 4 form nộp trong repo do không có link Google Form) · **Ngày:** 04/12/2026 · **Dữ liệu:** 10 clip / 200 frame (9 clip YouTube
+1. **Nhóm:** 2A202603116 · **Guideline:** v1 (nhóm chốt áp dụng; 4 form nộp trong repo do không có link Google Form) · **Ngày:** 04/12/2026 · **Dữ liệu:** 10 clip / 200 frame 
 2. **Mẫu kiểm:** 62 nhãn (track, 8 clip riêng, sau rework) · **lỗi nặng:** 0 (ngoài QCD-25) · **lỗi chính:** 0/62 = **0 %** (lần 1, trước rework: 14/63 = 22,2 %) · **lỗi nhẹ:** 3 · **lỗi dữ liệu (QCD):** QCD-25 10/10 clip, QCD-26 1, QCD-27 0
 3. **Đồng thuận (2 overlap clip):** F1 0,60 → 0,67 (v05), 0,34 → 0,39 (v06); kappa 0,67 → 0,83, 0,38 → 0,56; ID switch 3 → 0, 1 → 0 (3 cặp đo được ở cả hai vòng); F1 so với team-gold trung bình 0,65
 4. **Quyết định: Release** Lý do: nguồn và giấy phép đã đủ cho 9 clip (QCD-25 hết). Lỗi chính 0 % ≤ 5 %. Không còn ca chờ duyệt.
 5. **Rủi ro còn lại:**  lần kiểm thứ hai do lead làm; nếu coach Reject form nào thì sửa lại nhãn liên quan. Ghi thêm các việc chưa xong, ví dụ drivable CR-05 ở v05, v06 nếu chưa vẽ lại.
 
----
+---aaa
 
 ## Áp quy tắc theo thứ tự (lần kiểm thứ hai)
 
