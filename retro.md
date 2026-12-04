@@ -14,6 +14,6 @@ Khi kiểm Round 1, đây cũng là nhóm lỗi lớn nhất: 5/14 lỗi chính 
 
 **3. Nếu thu thập lại dữ liệu, nhóm sẽ thay đổi gì?**
 - **Nguồn:** ghi URL, giấy phép và `start_time` vào `sources.csv` ngay lúc tải video. Năm nay phải tìm lại link sau khi gán xong, và giấy phép chưa xác minh được nên lô dữ liệu phải Hold (QCD-25).
-- **Loại cảnh:** ưu tiên tự quay ở Việt Nam. 5/10 clip là đường nước ngoài (Mỹ: v05, v08, v09, v10; Hàn Quốc: v11), 3 clip có chữ in đè lên hình; 9/10 clip lấy từ YouTube mà chưa kiểm giấy phép Creative Commons.
+- **Loại cảnh:** ưu tiên tự quay ở Việt Nam. 5/10 clip là đường nước ngoài (Mỹ: v05, v08, v09, v10; Hàn Quốc: v11), 3 clip có chữ in đè lên hình; 9/10 clip lấy từ YouTube mà chưa kiểm giấy phép Creative Commons, 1 clip (v12) cắt từ TikTok không rõ chủ nên phải loại.
 - **Overlap clip:** chọn một clip vạch mờ hoặc bị xe máy che nhiều thay cho v05 (vạch rõ ở New York), đúng yêu cầu "2 clip khó nhất" của đề.
 - **Xuất file:** cả nhóm xuất CVAT for video 1.1 ngay từ Round 1. File dạng ảnh làm 3/6 cặp không đo được ID switch.

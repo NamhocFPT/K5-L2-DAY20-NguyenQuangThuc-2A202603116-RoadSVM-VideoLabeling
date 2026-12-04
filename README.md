@@ -6,7 +6,7 @@ Thành viên: Nguyễn Quang Thức (2A202603116), Nguyễn Hoài Nam (2A2026031
 
 | Yêu cầu | File | Ghi chú |
 | --- | --- | --- |
-| `sources.csv`, `contact_sheet.jpg`, `frames/` | `sources.csv`, `contact_sheet.jpg`, `Data/Frame/v05…v14/` | 10 clip × 20 frame, rộng 1280 px. URL YouTube 9/10 clip; giấy phép, start_time chưa xác minh (QCD-25) |
+| `sources.csv`, `contact_sheet.jpg`, `frames/` | `sources.csv`, `contact_sheet.jpg`, `Data/Frame/v05…v14/` | 10 clip × 20 frame, rộng 1280 px. 9 clip YouTube (giấy phép, start_time chưa xác minh); v12 từ TikTok không rõ chủ → đề xuất loại (QCD-25) |
 | `guideline_v0.pdf`, `guideline_v1.pdf`, `changelog.md` | cùng tên | v1: 8 thay đổi, mỗi dòng ghi mã form |
 | `cvat_export/` | `cvat_export/` | CVAT for video 1.1. Overlap: `v05_ann1…4`, `v06_ann1…4` + `v05_gold`, `v06_gold`. Clip riêng: `v07…v14` (bản sau rework) |
 | `iaa_report.md` | cùng tên | Đồng thuận v0 và v1, cách chốt team-gold, F1 từng người so với gold |
