@@ -76,6 +76,8 @@ Gộp đề xuất của cả nhóm: `cr_forms_draft.md` (Thắng CR-01…05, Na
 
 ## Theo dõi kết quả gửi (điền sau khi gửi)
 
+Gửi lúc ngoài giờ học (04/12/2026, sau 23h): coach duyệt sau hạn nộp. Trong lúc chờ, nhóm áp dụng theo quyết định của lead (xem `changelog.md`).
+
 | Mã nhóm | `cr_id` thật (Form sinh) | Người gửi | Ngày giờ | Coach: Approve / Reject / Need info | Ghi chú coach |
 | --- | --- | --- | --- | --- | --- |
 | CR-05 | | | | | |
