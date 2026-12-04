@@ -44,7 +44,6 @@ Chỗ 4 lộ ra khi có thêm nhãn của Nam. Bất đồng phụ (`lane.style`
 
 ## 3. Hạn chế của phép đo
 - Thức xuất file dạng ảnh nên ID switch chỉ đo được ở 3/6 cặp. Đề nghị Round 2 mọi người xuất **CVAT for video 1.1** (`<track>`).
-- File của Nam đặt tên `v05_label.xml`, `v06_label.xml`, chưa theo quy ước `<mssv>_<clip>_<tên>.xml`.
 - Nhãn của Thắng bắt đầu từ pre-label 4 model rồi sửa bằng script, nên có thiên hướng gán nhiều vật nhỏ mà model bắt được.
 
 ## 4. Đồng thuận v1 (Round 2) – chưa đo
