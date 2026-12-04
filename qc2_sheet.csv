@@ -61,7 +61,7 @@ Q59,v14,dohoanganh,2,lane,0-19,occ=0;style=solid;color=white,–,OK,"Đúng lớ
 Q60,v14,dohoanganh,3,traffic_light,0-19,occ=0;color=red,–,OK,"Đỏ, khớp bóng sáng",–,–
 Q61,v14,dohoanganh,4,traffic_light,0-19,occ=0;color=green,–,OK,Vỏ đèn thứ hai sáng xanh: hợp lệ theo CR-02,–,–
 Q62,v14,dohoanganh,5,traffic_light,0-10,occ=0;color=unknown,nghi_van,–,"Box ở đầu cần vươn trái, đèn nhìn nghiêng, color=unknown",Reviewer xem lại f0–10,–
-D1,v05–v14,–,–,–,–,,QCD-25,Hold,"sources.csv: 10/10 clip vẫn thiếu video_file, source_type, url_or_owner, licence_or_consent, start_time","Data lead bổ sung nguồn, giấy phép",D
+D1,v05–v14,–,–,–,–,,QCD-25,Hold,"sources.csv: URL YouTube 9/10 clip (v12 chưa có); giấy phép và start_time chưa xác minh 10/10 clip","Data lead bổ sung nguồn, giấy phép",D
 D2,v05–v14,–,–,–,–,,QCD-26,chinh,Repo GitHub công khai chứa 200 frame và contact_sheet.jpg chưa làm mờ,Chủ repo chuyển sang private,D
 D3,v05–v14,–,–,–,–,,QCD-27,OK,"10 clip × 20 frame, rộng 1280 px, tên và thứ tự đúng, 0 file trùng md5, không có frame lặp",–,–
 G1,v05,4 người,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold: HA 0,67 · Thắng 0,58 · Thức 0,70 · Nam 0,73","HA, Thức: vẽ lại drivable theo CR-05",–
