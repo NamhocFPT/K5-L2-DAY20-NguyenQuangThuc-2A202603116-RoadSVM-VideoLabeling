@@ -1,76 +1,68 @@
 qc_id,clip,annotator,track_id,label,frames,thuoc_tinh,ma_QC,muc,mo_ta,de_xuat,loai
-Q01,v07,nguyenquangthuc,(file dạng ảnh),drivable,0-19,,QCV-24; QCV-21,chinh,"Polygon khoét bỏ vùng xe máy, ô tô; occluded=0 ở 20 frame. File xuất dạng ảnh (<image>), không có ID track","Giữ vùng bị che trong polygon, bật occluded (CR-08); xuất lại CVAT for video 1.1",A
-Q02,v07,nguyenquangthuc,(file dạng ảnh),lane,0-19,,sai_lop; QC thieu thuoc tinh,chinh,"Hẻm không có vạch sơn; mép đường trái vẽ thành lane, thiếu style và color",Xoá lane,A
-Q03,v07,nguyenquangthuc,(file dạng ảnh),traffic_sign,0-19,,thieu thuoc tinh,chinh,"Biển cấm rẽ trái, đọc rõ, nhưng thiếu thuộc tính group",Ghi group = prohibitory,A
-Q04,v07,nguyenquangthuc,(file dạng ảnh),traffic_sign,0-19,,thieu thuoc tinh,chinh,"Biển phụ dưới biển cấm, thiếu thuộc tính group",Ghi group = auxiliary,A
-Q05,v08,nguyenquangthuc,0,crosswalk,0-10,,QCV-24,chinh,f5: ô tô đè lên phần phải vạch qua đường nhưng occluded=0,Bật occluded ở các frame bị xe che,A
-Q06,v08,nguyenquangthuc,2,drivable,0-19,,nghi_van,–,Polygon chỉ bao phần đường bên phải vạch qua đường; phạm vi drivable đang chờ CR-05,Sửa theo CR-05 khi được duyệt,B
-Q07,v08,nguyenquangthuc,18,lane,12-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q08,v08,nguyenquangthuc,11,traffic_light,0-10,color=unknown,QCV-22 thuoc tinh,chinh,Đèn đang sáng xanh nhưng color=unknown,Ghi green (đề xuất CR-04),B
-Q09,v08,nguyenquangthuc,13,traffic_sign,0-16,group=unknown,nghi_van,–,Biển tên đường TATNALL gán traffic_sign,Chờ CR-07 / E08,B
-Q10,v08,nguyenquangthuc,1,crosswalk,0-17,,–,OK,Polygon đổi hình liền mạch khi xe tiến gần (nhảy 110 px do chuyển động),–,–
-Q11,v08,nguyenquangthuc,4,lane,0-6,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q12,v08,nguyenquangthuc,7,traffic_light,0-19,color=unknown,QCV-22 thuoc tinh,chinh,Đèn đang sáng xanh nhưng color=unknown,Ghi green,B
-Q13,v08,nguyenquangthuc,15,traffic_sign,0-19,group=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q14,v08,nguyenquangthuc,19,lane,12-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q15,v08,nguyenquangthuc,9,traffic_light,0-17,color=unknown,QCV-22 thuoc tinh,chinh,Đèn đang sáng xanh nhưng color=unknown,Ghi green,B
-Q16,v08,nguyenquangthuc,16,traffic_sign,0-9,group=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q17,v09,nguyenhoainam,18,crosswalk,0-8,,–,OK,"Vạch tiến sát camera, kết thúc f8 khi ra khỏi đáy ảnh",–,–
-Q18,v09,nguyenhoainam,17,drivable,0-19,,QCV-23,nhe,"Polygon nhảy 162 px (f7→f8) và 253 px (f11→f12): f0–7 chỉ bao một phần mặt đường, sau đó bao toàn bộ",Giữ một phạm vi suốt clip (CR-05),B
-Q19,v09,nguyenhoainam,15,lane,0-7,style=solid;color=white,–,OK,Kết thúc f7 khi vạch ra khỏi đáy ảnh,–,–
-Q20,v09,nguyenhoainam,3,traffic_light,3-4,color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q21,v09,nguyenhoainam,30,traffic_sign,12-17,group=prohibitory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q22,v09,nguyenhoainam,14,lane,0-7,style=solid;color=white,–,OK,Kết thúc f7 khi vạch ra khỏi đáy ảnh,–,–
-Q23,v09,nguyenhoainam,11,traffic_light,0-17,color=green,QCV-22,chinh,Màu đèn unknown (f0–2) → green (f3–10) → unknown (f11–17): 2 lần flicker,Ghi green cả track,A
-Q24,v09,nguyenhoainam,25,traffic_sign,0-0,group=informatory,QCV-24; nghi_van,nhe,"Track 1 frame (f0) ở mép phải; vật là biển trạm xe buýt, không phải biển điều khiển giao thông",Xoá (CR-07),B
-Q25,v09,nguyenhoainam,13,lane,0-3,style=solid;color=white,–,OK,Kết thúc f3 khi ra khỏi đáy ảnh,–,–
-Q26,v09,nguyenhoainam,8,traffic_light,7-9,color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q27,v09,nguyenhoainam,29,traffic_sign,9-13,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q28,v09,nguyenhoainam,16,lane,0-2,style=solid;color=white,–,OK,Kết thúc f2 khi ra khỏi đáy ảnh,–,–
-Q29,v09,nguyenhoainam,19,traffic_light,0-18,color=unknown,QCV-22 thuoc tinh,chinh,Đèn đang sáng xanh nhưng color=unknown,Ghi green,B
-Q30,v10,nguyenhoainam,0,drivable,0-19,,QCV-24,chinh,"Mép trên polygon đi vòng quanh xe tải (khoét), occluded=0 ở 20 frame","Giữ vùng bị che, bật occluded (CR-08)",A
-Q31,v10,nguyenhoainam,1,lane,0-15,style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q32,v10,nguyenhoainam,2,lane,0-4,style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q33,v10,nguyenhoainam,3,lane,0-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q34,v10,nguyenhoainam,6,traffic_sign,0-13,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q35,v10,nguyenhoainam,7,traffic_sign,0-14,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q36,v10,nguyenhoainam,8,traffic_sign,0-15,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q37,v10,nguyenhoainam,9,traffic_sign,0-15,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q38,v10,nguyenhoainam,10,traffic_sign,0-19,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q39,v10,nguyenhoainam,4,lane,5-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q40,v10,nguyenhoainam,5,lane,13-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q41,v11,nguyenquocthang,0,drivable,0-19,,–,OK,Máy báo nhảy 300 px ở f18 do số đỉnh polygon đổi; xem f17–f18 hình không đổi,–,–
-Q42,v11,nguyenquocthang,1,lane,0-19,style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q43,v11,nguyenquocthang,2,lane,0-19,style=unknown;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q44,v11,nguyenquocthang,3,lane,0-19,style=unknown;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q45,v11,nguyenquocthang,4,lane,0-19,style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q46,v11,nguyenquocthang,5,traffic_sign,0-19,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q47,v11,nguyenquocthang,6,traffic_sign,14-19,group=warning,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q48,v12,nguyenquocthang,0,drivable,0-19,,–,OK,"occluded bật ở 20 frame (đông người, xe máy)",–,–
-Q49,v13,dohoanganh,0,traffic_sign,0-4,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q50,v13,dohoanganh,1,traffic_sign,0-4,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q51,v13,dohoanganh,2,traffic_sign,0-1,group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q52,v13,dohoanganh,3,traffic_sign,0-5,group=prohibitory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q53,v13,dohoanganh,4,traffic_sign,0-5,group=auxiliary,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q54,v13,dohoanganh,5,traffic_sign,0-17,group=prohibitory,–,OK,"Biển tiến gần, box lớn dần (máy báo nhảy 57–102 px)",–,–
-Q55,v13,dohoanganh,6,traffic_sign,0-19,group=warning,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q56,v13,dohoanganh,8,drivable,0-19,,QCV-24,chinh,"Polygon khoét quanh ô tô bên trái, occluded=0 ở 20 frame (đã nêu ở QC Round 1, chưa sửa)","Giữ vùng bị che, bật occluded (CR-08)",A
-Q57,v13,dohoanganh,7,traffic_sign,10-19,group=auxiliary,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q58,v14,dohoanganh,0,traffic_light,0-19,color=red,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q59,v14,dohoanganh,1,traffic_light,0-19,color=green,–,OK,Hai vỏ đèn khác màu cùng sáng: hợp lệ theo CR-02,–,–
-Q60,v14,dohoanganh,2,traffic_light,0-10,color=unknown,nghi_van,–,"Box ở đầu cần vươn trái, đèn nhìn nghiêng không thấy bóng; color=unknown hợp lệ nếu đúng là đèn",Reviewer xem lại f0–10,–
-Q61,v14,dohoanganh,3,lane,0-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q62,v14,dohoanganh,4,lane,0-19,style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
-Q63,v14,dohoanganh,5,drivable,0-19,,QCV-24,chinh,"Polygon khoét quanh người đi xe đạp (f4–f9), occluded=0 ở 20 frame (đã nêu ở QC Round 1, chưa sửa)","Giữ vùng bị che, bật occluded (CR-08)",A
-Q64,v09,nguyenhoainam,–,lane,8-19,,QCV-24 bo sot,chinh,Sau giao lộ (f8–f19) thấy rõ vạch đứt trắng mới nhưng không có track lane nào,Thêm track lane,A
-D1,v05–v14,–,–,–,–,,QCD-25,Hold,"sources.csv: 10/10 clip thiếu video_file, source_type, url_or_owner, licence_or_consent, start_time","Data lead bổ sung nguồn, giấy phép",D
-D2,v05–v14,–,–,–,–,,QCD-26,chinh,"Repo GitHub công khai (truy cập không đăng nhập trả HTTP 200) chứa 200 frame và contact_sheet.jpg chưa làm mờ biển số, mặt người",Chuyển repo sang private hoặc gỡ frames/ khỏi repo; dữ liệu chỉ để trên Drive lớp,D
-D3,v05–v14,–,–,–,–,,QCD-27,OK,"10 clip × 20 frame; rộng 1280 px (v12 cao 686 px); tên vXX_frameNN.jpg đúng thứ tự; 0 file trùng md5; frame liền nhau lệch ít nhất 0,64 % điểm ảnh (v11 đêm), không trùng",–,–
-G1,v05,dohoanganh,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,67: drivable 0,05 (chỉ vẽ làn ego, khoét quanh taxi), lane 0,93, đèn 1,00",Mở rộng drivable theo CR-05/CR-08,A
-G2,v05,nguyenquocthang,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,58: biển 0,00 (46 nhãn-frame biển 12–20 px chỉ mình Thắng gán), đèn 0,21, lane 0,76","Bỏ biển, đèn xa nếu CR-01 giữ ngưỡng 12 px mà nhóm vẫn không gán",B
-G3,v05,nguyenquangthuc,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,70: drivable 0,00; kappa lane.style 0,00 (khớp 50 %); màu đèn unknown (khớp 0 %)","Sửa drivable, style, màu đèn",A
-G4,v05,nguyenhoainam,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,69: drivable 0,15, crosswalk 0,86",Mở rộng drivable theo CR-05,A
-G5,v06,dohoanganh,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,79: lane 0,57, đèn 0,56, biển 0,84; kappa sign.group 0,00 (khớp 80 %)","Kiểm lại vạch đôi, nhóm biển",B
-G6,v06,nguyenquocthang,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,62: lane 0,14 (vạch đôi vẽ ở tâm), biển 0,53, đèn 0,61",Chờ CR-03 (vạch đôi),B
-G7,v06,nguyenquangthuc,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,69: lane 0,33, đèn 0,49; kappa 0,00 ở cả 4 thuộc tính (màu đèn unknown, vạch đôi thành 2 vạch trắng)","Sửa màu đèn, vạch đôi",A
-G8,v06,nguyenhoainam,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold 0,47: drivable 0,25 (chỉ phần cùng chiều), biển 0,00 (không gán biển)","Mở rộng drivable theo CR-05, gán biển",A
+Q01,v07,nguyenquangthuc,0,drivable,0-19,occ=8,nghi_van,–,"Đã bật occluded 8 frame; polygon chỉ phủ phần giữa hẻm, phạm vi chờ CR-05",Vẽ lại phạm vi khi CR-05 được duyệt,B
+Q02,v07,nguyenquangthuc,1,traffic_sign,0-19,occ=0;group=prohibitory,–,OK,Đã sửa: group=prohibitory (biển cấm rẽ trái),–,–
+Q03,v07,nguyenquangthuc,2,traffic_sign,0-19,occ=0;group=auxiliary,–,OK,Đã sửa: group=auxiliary (biển phụ),–,–
+Q04,v08,nguyenquangthuc,6,crosswalk,0-10,occ=6,–,OK,Đã sửa: occluded bật 6 frame khi ô tô đè lên vạch,–,–
+Q05,v08,nguyenquangthuc,0,drivable,0-19,occ=11,nghi_van,–,"Đã bật occluded 11 frame; polygon chỉ phủ phần đường bên phải, phạm vi chờ CR-05",Vẽ lại phạm vi khi CR-05 được duyệt,B
+Q06,v08,nguyenquangthuc,1,lane,0-6,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q07,v08,nguyenquangthuc,13,traffic_light,0-8,occ=0;color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q08,v08,nguyenquangthuc,17,traffic_sign,0-18,occ=0;group=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q09,v08,nguyenquangthuc,7,crosswalk,0-17,occ=0,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q10,v08,nguyenquangthuc,5,lane,12-19,occ=1;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q11,v08,nguyenquangthuc,11,traffic_light,0-19,occ=0;color=green,–,OK,"Đã sửa: color unknown → green, khớp bóng đang sáng",–,–
+Q12,v08,nguyenquangthuc,16,traffic_sign,0-16,occ=0;group=unknown,nghi_van,–,Biển tên đường TATNALL gán traffic_sign,Chờ CR-07 / E08,B
+Q13,v08,nguyenquangthuc,2,lane,0-6,occ=4;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q14,v08,nguyenquangthuc,9,traffic_light,0-9,occ=0;color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q15,v08,nguyenquangthuc,19,traffic_sign,0-9,occ=0;group=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q16,v09,nguyenhoainam,9,crosswalk,0-8,occ=0,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q17,v09,nguyenhoainam,0,drivable,0-19,occ=0,QCV-23,nhe,Polygon nhảy 162 px (f7→f8) và 253 px (f11→f12) do đổi phạm vi giữa clip,Giữ một phạm vi suốt clip (CR-05),B
+Q18,v09,nguyenhoainam,7,lane,17-19,occ=0;style=solid;color=white,–,OK,Đã thêm: vạch phân làn rẽ phải f17–19 (bỏ sót ở Round 1),–,–
+Q19,v09,nguyenhoainam,13,traffic_light,0-17,occ=0;color=green,–,OK,"Đã sửa: green suốt track, hết flicker",–,–
+Q20,v09,nguyenhoainam,27,traffic_sign,0-5,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q21,v09,nguyenhoainam,3,lane,0-7,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q22,v09,nguyenhoainam,21,traffic_light,6-8,occ=0;color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q23,v09,nguyenhoainam,30,traffic_sign,0-0,occ=0;group=informatory,QCV-24; nghi_van,nhe,"Track 1 frame ở mép phải; biển trạm xe buýt, không phải biển điều khiển giao thông",Xoá nếu CR-07 được duyệt,B
+Q24,v09,nguyenhoainam,4,lane,0-2,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q25,v09,nguyenhoainam,17,traffic_light,1-7,occ=0;color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q26,v09,nguyenhoainam,25,traffic_sign,0-17,occ=0;group=informatory,nghi_van,–,Biển tên đường KING ST gán traffic_sign,Chờ CR-07 / E08,B
+Q27,v09,nguyenhoainam,8,lane,17-18,occ=0;style=dashed;color=white,–,OK,Đã thêm: vạch đứt bên trái f17–18 (bỏ sót ở Round 1),–,–
+Q28,v09,nguyenhoainam,19,traffic_light,2-13,occ=0;color=unknown,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q29,v10,nguyenhoainam,0,drivable,0-19,occ=20,–,OK,Đã sửa: occluded bật 20 frame; mép trên đi theo đáy xe tải ở đường chân trời,–,–
+Q30,v10,nguyenhoainam,1,lane,0-15,occ=0;style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q31,v10,nguyenhoainam,2,lane,0-4,occ=0;style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q32,v10,nguyenhoainam,3,lane,0-19,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q33,v10,nguyenhoainam,6,traffic_sign,0-13,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q34,v10,nguyenhoainam,7,traffic_sign,0-14,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q35,v10,nguyenhoainam,8,traffic_sign,0-15,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q36,v10,nguyenhoainam,9,traffic_sign,0-15,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q37,v10,nguyenhoainam,10,traffic_sign,0-19,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q38,v10,nguyenhoainam,4,lane,5-19,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q39,v10,nguyenhoainam,5,lane,13-19,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q40,v11,nguyenquocthang,0,drivable,0-19,occ=0,–,OK,Máy báo nhảy 300 px ở f18 do số đỉnh đổi; hình không đổi,–,–
+Q41,v11,nguyenquocthang,1,lane,0-19,occ=0;style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q42,v11,nguyenquocthang,2,lane,0-19,occ=0;style=unknown;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q43,v11,nguyenquocthang,3,lane,0-19,occ=0;style=unknown;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q44,v11,nguyenquocthang,4,lane,0-19,occ=0;style=dashed;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q45,v11,nguyenquocthang,5,traffic_sign,0-19,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q46,v11,nguyenquocthang,6,traffic_sign,14-19,occ=0;group=warning,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q47,v12,nguyenquocthang,0,drivable,0-19,occ=20,–,OK,"Đã sửa: bù vùng người đứng trên lòng đường, occluded 20 frame",–,–
+Q48,v13,dohoanganh,0,drivable,0-19,occ=20,–,OK,"Đã sửa: polygon phủ cả vùng dưới ô tô bên trái, occluded 20 frame",–,–
+Q49,v13,dohoanganh,1,traffic_sign,0-4,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q50,v13,dohoanganh,2,traffic_sign,0-4,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q51,v13,dohoanganh,3,traffic_sign,0-1,occ=0;group=informatory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q52,v13,dohoanganh,4,traffic_sign,0-5,occ=0;group=prohibitory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q53,v13,dohoanganh,5,traffic_sign,0-5,occ=0;group=auxiliary,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q54,v13,dohoanganh,6,traffic_sign,0-17,occ=0;group=prohibitory,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q55,v13,dohoanganh,7,traffic_sign,0-19,occ=0;group=warning,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q56,v13,dohoanganh,8,traffic_sign,10-19,occ=0;group=auxiliary,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q57,v14,dohoanganh,0,drivable,0-19,occ=20,QCV-23,nhe,"Phạm vi đổi giữa các frame: f10 chỉ phủ phần bên trái người đi xe đạp, f11 phủ rộng hơn; occluded đã bật 20 frame",Giữ một phạm vi suốt clip (CR-05),B
+Q58,v14,dohoanganh,1,lane,0-19,occ=5;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q59,v14,dohoanganh,2,lane,0-19,occ=0;style=solid;color=white,–,OK,"Đúng lớp, thuộc tính, vòng đời track",–,–
+Q60,v14,dohoanganh,3,traffic_light,0-19,occ=0;color=red,–,OK,"Đỏ, khớp bóng sáng",–,–
+Q61,v14,dohoanganh,4,traffic_light,0-19,occ=0;color=green,–,OK,Vỏ đèn thứ hai sáng xanh: hợp lệ theo CR-02,–,–
+Q62,v14,dohoanganh,5,traffic_light,0-10,occ=0;color=unknown,nghi_van,–,"Box ở đầu cần vươn trái, đèn nhìn nghiêng, color=unknown",Reviewer xem lại f0–10,–
+D1,v05–v14,–,–,–,–,,QCD-25,Hold,"sources.csv: 10/10 clip vẫn thiếu video_file, source_type, url_or_owner, licence_or_consent, start_time","Data lead bổ sung nguồn, giấy phép",D
+D2,v05–v14,–,–,–,–,,QCD-26,chinh,Repo GitHub công khai chứa 200 frame và contact_sheet.jpg chưa làm mờ,Chủ repo chuyển sang private,D
+D3,v05–v14,–,–,–,–,,QCD-27,OK,"10 clip × 20 frame, rộng 1280 px, tên và thứ tự đúng, 0 file trùng md5, không có frame lặp",–,–
+G1,v05,4 người,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold: HA 0,67 · Thắng 0,58 · Thức 0,70 · Nam 0,73","HA, Thức: vẽ lại drivable theo CR-05",–
+G2,v06,4 người,–,(mọi lớp),0-19,,so_gold,–,"F1 so với team-gold: HA 0,79 · Thắng 0,62 · Thức 0,67 · Nam 0,47","Nam: drivable theo CR-05, gán biển",–

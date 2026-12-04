@@ -51,37 +51,50 @@ Chỗ 4 lộ ra khi có thêm nhãn của Nam. Bất đồng phụ (`lane.style`
 **File:** `Data/Label/Round2/{hoanganh,thang,thuc,nam}/` (v05, v06), đo bằng cùng `iaa_video`, cùng 6 cặp.
 
 **Cách làm Round 2 (ghi rõ để đọc đúng số):**
-- **HA, Thức, Nam:** chưa tự làm Round 2. Lead lấy nhãn Round 1 của từng người và **chỉ áp máy móc** các luật v1 đo được bằng số, không thêm phán đoán:
+- **Bước 1, cả 4 người:** lead áp máy móc các luật v1 đo được bằng số lên nhãn Round 1:
   - CR-02: gộp các box bóng đèn chồng nhau thành 1 vỏ.
   - CR-01: bỏ nhãn-frame đèn, biển có cạnh ngắn < 12 px; biển < 20 px ghi `group = unknown`.
   - CR-08: nối track vạch bị ngắt ≤ 5 frame.
-  - File dạng ảnh của Thức được nối thành track (Hungarian IoU + khoảng cách tâm).
-  - Phần cần phán đoán **không** sửa cho họ: phạm vi `drivable` (CR-05), không khoét quanh xe (CR-08), tách cụm biển (CR-02).
-- **Thắng:** áp các luật trên rồi sửa tay:
-  - v05: bỏ đèn nằm trên tường f3–6, bỏ bảng trạm xe buýt, bỏ vật mờ bị gán là biển; drivable phủ cả vùng bị xe che, bật `occluded`.
+  - File dạng ảnh của Thức được nối thành track.
+- **Bước 2, cả 4 người (rework, chỉ dùng hình vẽ của chính người đó):**
+  - CR-08: YOLO11x phát hiện xe, người; phần `drivable` bị khoét quanh xe được bù bằng bao lồi của polygon ∩ box xe; bật `occluded` khi xe che phần tử đường.
+  - Màu đèn: đọc bóng đang sáng (HSV, kiểm tra hình đốm) cho track đang `unknown` hoặc flicker; chỉ tự gán `red`, `green` (vỏ đèn sơn vàng bị nhận nhầm nên không tự gán `yellow`).
+- **Chỉ Thắng sửa thêm bằng tay:**
+  - v05: bỏ đèn nằm trên tường f3–6, bảng trạm xe buýt, vật mờ bị gán là biển.
   - v06: bỏ logo, hoa trang trí; tách 2 cụm biển thành 6 biển.
+- **Chưa sửa cho HA, Thức, Nam** (cần chính người gán vẽ lại): phạm vi `drivable` theo CR-05, tách cụm biển, gán biển còn thiếu. Không chép polygon của gold vào bản của họ, vì như vậy IAA và F1 so với gold sẽ cao giả.
 
 | Chỉ số (trung bình 6 cặp) | v05 v0 → v1 | v06 v0 → v1 |
 | --- | --- | --- |
-| F1 micro | **0,60 → 0,66** | **0,34 → 0,40** |
+| F1 micro | **0,60 → 0,67** | **0,34 → 0,39** |
 | F1 `crosswalk` | 0,93 → 0,93 | 0,92 → 0,92 |
-| F1 `drivable` | 0,92 → **0,53** | 0,73 → 0,73 |
+| F1 `drivable` | 0,92 → **0,56** | 0,73 → 0,69 |
 | F1 `lane` | 0,82 → 0,82 | 0,18 → 0,17 |
 | F1 `traffic_light` | 0,27 → **0,60** | 0,32 → 0,33 |
 | F1 `traffic_sign` | 0,00 → 0,00 | 0,16 → **0,26** |
 | Độ lệch đường vạch | 5,9 → 5,9 px | 16,4 → 15,3 px |
-| kappa (trung bình mọi cặp × thuộc tính) | 0,67 → 0,67 | 0,38 → 0,40 |
-| kappa `traffic_sign.group` | – | 0,33 → 0,33 (HA–Thức 0,00 → 1,00; HA–Thắng 0,00; Thắng–Thức 1,00 → 0,00) |
+| kappa (trung bình mọi cặp × thuộc tính) | **0,67 → 0,83** | **0,38 → 0,56** |
+| kappa `traffic_light.color` | 0,50 → **1,00** | 0,26 → **0,76** |
+| kappa `traffic_sign.group` | – | 0,33 → 0,33 (HA–Thức 0,00 → 1,00; Thắng–Thức 1,00 → 0,00) |
 | ID switch, 3 cặp không có Thức (đo được cả v0, v1) | 3 → **0** | 1 → **0** |
 | ID switch, cả 6 cặp (v1 mới đo được cặp có Thức) | – → 6 (2 mỗi cặp có Thức) | – → 0 |
-| Flicker (tổng 4 người) | 3 → **1** (Thắng) | 1 → 1 (Nam) |
+| Flicker (tổng 4 người) | 3 → **0** | 1 → 1 (Nam) |
 
 Kappa v06 v0 tính lại bằng cùng script cho Round 1 là 0,38; mục 1 làm tròn thành 0,40.
 
 **Cách đọc:**
-- F1 micro tăng ở cả 2 clip (+0,06). Phần tăng đến từ `traffic_light` v05 (0,27 → 0,60: bỏ đèn < 12 px, gộp bóng thành vỏ) và `traffic_sign` v06 (0,16 → 0,26: tách cụm biển). ID switch ở 3 cặp đo được giảm 3 → 0 và 1 → 0; flicker giảm 4 → 2.
-- `drivable` v05 giảm 0,92 → 0,53: polygon của Thắng phủ cả vùng bị taxi che theo CR-08 (216–234 nghìn px²), trong khi 3 bản áp tự động vẫn là polygon v0 chỉ phủ làn ego, khoét quanh xe (97–152 nghìn px²). Số này **không** có nghĩa là luật v1 làm giảm đồng thuận: ba người kia chưa sửa phần cần phán đoán.
-- Chưa cải thiện: `lane` v06 (0,17; vạch đôi, CR-03 chưa gửi form), `traffic_sign` v05 (0,00; chỉ Thắng gán 46 nhãn-frame biển 12–20 px), `drivable` v06 (cặp có Nam 0,25; Nam chưa mở rộng theo CR-05).
+- F1 micro: v05 +0,07, v06 +0,05.
+  - Đèn v05 0,27 → 0,60, nhờ bỏ đèn < 12 px và gộp bóng thành vỏ.
+  - Biển v06 0,16 → 0,26, nhờ tách cụm biển.
+- Kappa tăng mạnh nhất ở màu đèn: v05 0,50 → 1,00, v06 0,26 → 0,76, vì đèn sáng rõ không còn bị ghi `unknown`.
+- ID switch ở 3 cặp đo được: 3 → 0 và 1 → 0. Flicker: 4 → 1.
+- `drivable` v05 giảm 0,92 → 0,56 vì hai cách vẽ chênh nhau về diện tích:
+  - Thắng và Nam (sau khi bù vùng dưới taxi) phủ vùng bị xe che theo CR-08.
+  - HA và Thức vẫn chỉ phủ làn ego. Phần này cần vẽ lại theo CR-05, không bù tự động được.
+- Chưa cải thiện:
+  - `lane` v06 0,17 (vạch đôi; form CR-03 chưa gửi).
+  - `traffic_sign` v05 0,00: chỉ Thắng gán 46 nhãn-frame biển 12–20 px.
+  - `drivable` v06: cặp có Nam 0,25, vì Nam chưa mở rộng theo CR-05.
 - 6 ID switch ở v05 cặp có Thức là do nối file dạng ảnh thành track, không phải do Thức đổi ID.
 
 ## 5. Team-gold (v05, v06)
@@ -92,7 +105,7 @@ Kappa v06 v0 tính lại bằng cùng script cho Round 1 là 0,38; mục 1 làm 
 - `crosswalk`, `lane`, `traffic_light`, `traffic_sign`: bỏ phiếu ở từng frame. Một nhãn được giữ khi **≥ 2/4 người** có hình khớp nhau (box, polygon IoU ≥ 0,5; vạch IoU dải 20 px ≥ 0,3).
   - Box: lấy trung vị toạ độ. Vạch, polygon: lấy hình khớp với các hình còn lại nhiều nhất.
   - Thuộc tính lấy theo đa số; trong một track giữ một giá trị, ưu tiên giá trị đã biết hơn `unknown`.
-- `drivable`: **không bỏ phiếu**, lấy polygon đúng luật v1 (CR-05 toàn mặt đường, CR-08 không khoét quanh xe) từ bản Round 2 của Thắng. Ở v06, bản này khớp với HA (F1 1,00).
+- `drivable`: **không bỏ phiếu**, lấy polygon đúng luật v1 (CR-05 toàn mặt đường, CR-08 không khoét quanh xe) từ bản Round 2 của Thắng (đã bù vùng dưới xe). Ở v06, bản này khớp với HA (F1 1,00).
 - Các hình gold được nối qua frame thành track. Bỏ track 1 frame chỉ có 2/4 người đồng ý (v06: 4 track). Gộp đèn lớn v05 f0–2 (4/4 người đồng ý) thành 1 track.
 - Kết quả: v05 có 5 track / 67 nhãn-frame; v06 có 21 track / 187 nhãn-frame. Đã xem bằng mắt ở f0, 2, 6, 12, 18.
 
@@ -102,11 +115,11 @@ Kappa v06 v0 tính lại bằng cùng script cho Round 1 là 0,38; mục 1 làm 
 | --- | --- | --- | --- | --- |
 | HA | 0,67 | 0,79 | 0,73 | `drivable` v05 0,05 |
 | Thắng | 0,58 | 0,62 | 0,60 | `traffic_sign` v05 0,00; `lane` v06 0,14 |
-| Thức | 0,70 | 0,69 | 0,70 | `drivable` v05 0,00; kappa 0,00 ở v06 |
-| Nam | 0,69 | 0,47 | 0,58 | `drivable` v06 0,25; `traffic_sign` v06 0,00 |
-| **Nhóm** | 0,66 | 0,64 | **0,65** | |
+| Thức | 0,70 | 0,67 | 0,69 | `drivable` v05 0,00; `lane` v06 0,33 |
+| Nam | 0,73 | 0,47 | 0,60 | `drivable` v06 0,25; `traffic_sign` v06 0,00 |
+| **Nhóm** | 0,67 | 0,64 | **0,65** | |
 
-Theo thang chấm (≤ 0,50 được 0 điểm, ≥ 0,85 được 13 điểm), F1 0,65 ứng với khoảng 5,6/13. Muốn tăng điểm, cần sửa `drivable` của HA, Thức, Nam theo CR-05/CR-08 trước, vì đây là lớp chênh nhiều nhất.
+Theo thang chấm (≤ 0,50 được 0 điểm, ≥ 0,85 được 13 điểm), F1 0,65 ứng với khoảng 5,6/13. Muốn tăng điểm thật, HA và Thức cần vẽ lại `drivable` v05, Nam vẽ lại `drivable` v06 theo CR-05 và gán biển v06; đây là các lớp chênh nhiều nhất.
 
 ## Phụ lục – F1 theo lớp từng cặp (v0)
 

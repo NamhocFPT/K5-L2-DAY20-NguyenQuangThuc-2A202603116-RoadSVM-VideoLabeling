@@ -12,7 +12,12 @@
 - CR-08: nối track vạch bị ngắt ≤ 5 frame.
 - File dạng ảnh được nối thành track CVAT for video 1.1.
 
+**Rework (áp cho cả 4 người, chỉ dùng hình vẽ của chính người đó):**
+- CR-08: bù phần `drivable` bị khoét quanh xe (bao lồi ∩ box xe từ YOLO11x); bật `occluded` khi xe che.
+- Màu đèn: đọc bóng đang sáng (HSV) cho track đang `unknown` hoặc flicker; chỉ tự gán `red`, `green`.
+
+Chi tiết cách sửa ở `Data/Label/Rework/README.md`.
+
 **Chưa sửa (cần người gán phán đoán):**
 - Phạm vi `drivable` theo CR-05.
-- `drivable` không khoét quanh xe, bật `occluded` theo CR-08.
 - Tách cụm biển theo CR-02.
