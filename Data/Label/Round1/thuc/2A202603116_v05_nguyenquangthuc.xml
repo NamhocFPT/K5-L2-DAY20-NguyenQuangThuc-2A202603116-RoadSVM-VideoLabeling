@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2812893</id>
+      <name>v05</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 10:28:36.060942+00:00</created>
+      <updated>2026-12-04 10:41:18.586929+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4793109</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>https://app.cvat.ai/api/tasks/2812893/dataset/export/api/jobs/4797763</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>nguyenquangthuc.info@gmail.com</username>
+        <email>nguyenquangthuc.info@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#fafa37</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double_solid
+solid_dashed
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#b83df5</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#ff9b3d</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#33ddff</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#ff3333</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#3d3df5</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>prohibitory
+warning
+mandatory
+informatory
+auxiliary
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#ffffff</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#24b353</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_text</name>
+          <color>#ff6ad5</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>text</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value></default_value>
+              <values></values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 11:08:54.733319+00:00</dumped>
+  </meta>
+  <image id="0" name="v05_frame00.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="217.20,681.50;1280.00,693.10;1279.20,624.90;790.60,604.13;167.70,616.00;200.42,626.03" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="907.20,608.25;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="432.15" ytl="78.82" xbr="462.56" ybr="154.83" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="1032.55,720.00;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;209.95,642.81;221.97,692.21;229.13,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="584.05,604.99;638.03,533.01" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="1" name="v05_frame01.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="244.35,700.75;1280.00,706.55;1279.47,656.60;1279.60,650.85;790.60,628.42;235.90,636.30;212.20,636.90;228.56,641.92" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="944.40,636.08;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="393.60" ytl="25.40" xbr="423.57" ybr="112.40" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="1035.73,719.02;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;230.47,636.51;235.10,647.61;242.71,694.94;247.49,713.47;250.14,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="574.62,625.44;639.26,534.25" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="2" name="v05_frame02.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="271.50,720.00;1280.00,720.00;1279.73,688.30;1280.00,676.80;790.60,652.70;304.10,656.60;256.70,657.80" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="981.60,663.90;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="346.50" ytl="0.00" xbr="384.58" ybr="58.91" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="1038.90,718.03;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;250.98,630.20;260.25,652.40;263.46,697.67;265.84,706.93;271.16,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="565.20,645.90;640.50,535.50" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="3" name="v05_frame03.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="291.50,719.50;1280.00,720.00;1280.00,713.10;790.60,691.20;339.00,693.60;288.00,694.30" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="1021.25,691.95;750.64,501.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1042.08,717.05;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;271.50,623.90;285.40,657.20;284.20,700.40;292.17,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="538.95,682.95;640.33,533.38" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="4" name="v05_frame04.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1060.90,720.00;755.90,506.20" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1045.25,716.07;815.05,548.41;789.74,530.53;777.08,521.59;627.13,532.29;502.24,532.29;294.77,611.23;310.23,653.53;307.87,706.93;313.18,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="512.70,720.00;640.15,531.25" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="5" name="v05_frame05.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1073.90,720.00;750.64,501.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1048.43,715.08;815.05,548.41;802.39,539.47;777.08,521.59;627.13,532.29;502.24,532.29;318.03,598.57;335.07,649.87;331.53,713.47;334.19,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="511.75,719.00;639.98,529.12" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="6" name="v05_frame06.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1051.60,714.10;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;341.30,585.90;359.90,646.20;355.20,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;639.80,527.00" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="7" name="v05_frame07.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;784.20,508.90" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;627.13,532.29;502.24,532.29;341.30,585.90;359.90,646.20;355.20,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;638.25,526.40" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="8" name="v05_frame08.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;765.90,496.70" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;509.00,520.70;384.10,571.80;401.40,630.90;391.20,720.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="9" name="v05_frame09.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;765.20,498.30" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;516.15,520.30;500.10,525.58;399.68,597.20;412.65,641.53;382.83,719.18" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="10" name="v05_frame10.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;764.50,499.90" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;523.30,519.90;491.20,530.45;415.25,622.60;423.90,652.15;374.45,718.35" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="11" name="v05_frame11.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;763.80,501.50" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;530.45,519.50;482.30,535.33;430.83,648.00;435.15,662.78;366.08,717.53" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="12" name="v05_frame12.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;763.10,503.10" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;537.60,519.10;473.40,540.20;446.40,673.40;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="13" name="v05_frame13.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;761.99,503.76" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;826.47,543.56;792.23,519.87;630.20,523.70;533.97,520.86;475.27,539.84;452.71,669.20;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="14" name="v05_frame14.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;760.87,504.41" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;825.54,545.31;790.36,521.04;630.20,523.70;530.34,522.61;477.14,539.49;459.03,665.00;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="15" name="v05_frame15.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;759.76,505.07" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;824.61,547.07;788.49,522.21;630.20,523.70;526.71,524.37;479.01,539.13;465.34,660.80;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="16" name="v05_frame16.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;758.64,505.73" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;823.69,548.83;786.61,523.39;630.20,523.70;523.09,526.13;480.89,538.77;471.66,656.60;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="17" name="v05_frame17.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;757.53,506.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;822.76,550.59;784.74,524.56;630.20,523.70;519.46,527.89;482.76,538.41;477.97,652.40;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="18" name="v05_frame18.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;756.41,507.04" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;821.83,552.34;782.87,525.73;630.20,523.70;515.83,529.64;484.63,538.06;484.29,648.20;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+  <image id="19" name="v05_frame19.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="1086.90,720.00;755.30,507.70" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="1071.50,718.80;820.90,554.10;781.00,526.90;630.20,523.70;512.20,531.40;486.50,537.70;490.60,644.00;357.70,716.70" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </image>
+</annotations>
