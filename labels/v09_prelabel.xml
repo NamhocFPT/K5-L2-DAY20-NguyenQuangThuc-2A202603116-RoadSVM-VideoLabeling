@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="v09_frame00.jpg" width="1280" height="720" />
+  <image id="1" name="v09_frame01.jpg" width="1280" height="720" />
+  <image id="2" name="v09_frame02.jpg" width="1280" height="720" />
+  <image id="3" name="v09_frame03.jpg" width="1280" height="720" />
+  <image id="4" name="v09_frame04.jpg" width="1280" height="720" />
+  <image id="5" name="v09_frame05.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1017.58" ytl="297.36" xbr="1038.78" ybr="342.92" occluded="0" source="auto" />
+  </image>
+  <image id="6" name="v09_frame06.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="579.46" ytl="378.36" xbr="591.56" ybr="404.18" occluded="0" source="auto" />
+  </image>
+  <image id="7" name="v09_frame07.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1134.29" ytl="239.10" xbr="1167.73" ybr="296.52" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="574.49" ytl="371.58" xbr="586.82" ybr="395.59" occluded="0" source="auto" />
+  </image>
+  <image id="8" name="v09_frame08.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1224.52" ytl="194.37" xbr="1271.99" ybr="259.92" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="1016.30" ytl="294.32" xbr="1044.14" ybr="342.79" occluded="0" source="auto" />
+  </image>
+  <image id="9" name="v09_frame09.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1202.17" ytl="216.66" xbr="1240.08" ybr="283.13" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="561.90" ytl="355.48" xbr="575.67" ybr="384.37" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="463.69" ytl="349.30" xbr="477.59" ybr="384.60" occluded="0" source="auto" />
+  </image>
+  <image id="10" name="v09_frame10.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="556.26" ytl="348.56" xbr="569.44" ybr="381.07" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="446.29" ytl="341.22" xbr="460.82" ybr="374.76" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="1131.06" ytl="255.74" xbr="1165.50" ybr="303.76" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="653.74" ytl="350.97" xbr="668.96" ybr="385.88" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="984.21" ytl="393.41" xbr="1022.75" ybr="418.81" occluded="0" source="auto" />
+  </image>
+  <image id="11" name="v09_frame11.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="547.32" ytl="338.25" xbr="562.32" ybr="375.71" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="1222.01" ytl="212.45" xbr="1265.94" ybr="316.33" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="655.28" ytl="343.82" xbr="672.56" ybr="380.39" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="1045.71" ytl="383.40" xbr="1082.50" ybr="428.31" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="1032.64" ytl="391.04" xbr="1052.88" ybr="421.08" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="426.19" ytl="334.52" xbr="443.15" ybr="369.75" occluded="0" source="auto" />
+  </image>
+  <image id="12" name="v09_frame12.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="538.68" ytl="330.64" xbr="554.54" ybr="372.02" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="402.68" ytl="324.08" xbr="420.03" ybr="366.10" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="657.84" ytl="333.89" xbr="675.63" ybr="379.00" occluded="0" source="auto" />
+  </image>
+  <image id="13" name="v09_frame13.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="526.67" ytl="314.19" xbr="547.90" ybr="364.20" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="374.28" ytl="303.92" xbr="395.06" ybr="354.60" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="665.16" ytl="325.72" xbr="683.09" ybr="375.15" occluded="0" source="auto" />
+  </image>
+  <image id="14" name="v09_frame14.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="334.17" ytl="275.29" xbr="360.16" ybr="333.12" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="513.45" ytl="288.03" xbr="536.29" ybr="342.65" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="671.78" ytl="296.74" xbr="694.95" ybr="350.32" occluded="0" source="auto" />
+  </image>
+  <image id="15" name="v09_frame15.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="494.44" ytl="244.34" xbr="521.82" ybr="310.94" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="283.62" ytl="221.69" xbr="313.39" ybr="299.99" occluded="0" source="auto" />
+  </image>
+  <image id="16" name="v09_frame16.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="469.40" ytl="192.16" xbr="500.18" ybr="267.70" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="700.09" ytl="206.55" xbr="728.17" ybr="280.72" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="210.42" ytl="173.55" xbr="250.83" ybr="256.50" occluded="0" source="auto" />
+  </image>
+  <image id="17" name="v09_frame17.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="723.29" ytl="119.49" xbr="760.35" ybr="218.03" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="428.69" ytl="101.55" xbr="470.60" ybr="201.99" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="99.55" ytl="68.72" xbr="155.10" ybr="183.71" occluded="0" source="auto" />
+  </image>
+  <image id="18" name="v09_frame18.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="764.72" ytl="0.40" xbr="816.78" ybr="101.64" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="352.01" ytl="0.76" xbr="407.44" ybr="75.20" occluded="0" source="auto" />
+  </image>
+  <image id="19" name="v09_frame19.jpg" width="1280" height="720" />
+</annotations>

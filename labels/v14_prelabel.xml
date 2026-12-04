@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="v14_frame00.jpg" width="1280" height="720" />
+  <image id="1" name="v14_frame01.jpg" width="1280" height="720" />
+  <image id="2" name="v14_frame02.jpg" width="1280" height="720" />
+  <image id="3" name="v14_frame03.jpg" width="1280" height="720" />
+  <image id="4" name="v14_frame04.jpg" width="1280" height="720" />
+  <image id="5" name="v14_frame05.jpg" width="1280" height="720" />
+  <image id="6" name="v14_frame06.jpg" width="1280" height="720" />
+  <image id="7" name="v14_frame07.jpg" width="1280" height="720" />
+  <image id="8" name="v14_frame08.jpg" width="1280" height="720" />
+  <image id="9" name="v14_frame09.jpg" width="1280" height="720" />
+  <image id="10" name="v14_frame10.jpg" width="1280" height="720" />
+  <image id="11" name="v14_frame11.jpg" width="1280" height="720" />
+  <image id="12" name="v14_frame12.jpg" width="1280" height="720" />
+  <image id="13" name="v14_frame13.jpg" width="1280" height="720" />
+  <image id="14" name="v14_frame14.jpg" width="1280" height="720" />
+  <image id="15" name="v14_frame15.jpg" width="1280" height="720" />
+  <image id="16" name="v14_frame16.jpg" width="1280" height="720" />
+  <image id="17" name="v14_frame17.jpg" width="1280" height="720" />
+  <image id="18" name="v14_frame18.jpg" width="1280" height="720" />
+  <image id="19" name="v14_frame19.jpg" width="1280" height="720" />
+</annotations>

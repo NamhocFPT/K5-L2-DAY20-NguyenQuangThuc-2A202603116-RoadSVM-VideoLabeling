@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="v11_frame00.jpg" width="1280" height="720" />
+  <image id="1" name="v11_frame01.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="1132.69" ytl="459.63" xbr="1147.65" ybr="476.29" occluded="0" source="auto" />
+  </image>
+  <image id="2" name="v11_frame02.jpg" width="1280" height="720" />
+  <image id="3" name="v11_frame03.jpg" width="1280" height="720" />
+  <image id="4" name="v11_frame04.jpg" width="1280" height="720" />
+  <image id="5" name="v11_frame05.jpg" width="1280" height="720" />
+  <image id="6" name="v11_frame06.jpg" width="1280" height="720" />
+  <image id="7" name="v11_frame07.jpg" width="1280" height="720" />
+  <image id="8" name="v11_frame08.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="543.62" ytl="444.92" xbr="578.63" ybr="484.65" occluded="0" source="auto" />
+  </image>
+  <image id="9" name="v11_frame09.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="733.47" ytl="449.02" xbr="751.82" ybr="471.95" occluded="0" source="auto" />
+    <box label="traffic_light" xtl="526.76" ytl="438.53" xbr="571.74" ybr="487.11" occluded="0" source="auto" />
+  </image>
+  <image id="10" name="v11_frame10.jpg" width="1280" height="720" />
+  <image id="11" name="v11_frame11.jpg" width="1280" height="720" />
+  <image id="12" name="v11_frame12.jpg" width="1280" height="720" />
+  <image id="13" name="v11_frame13.jpg" width="1280" height="720" />
+  <image id="14" name="v11_frame14.jpg" width="1280" height="720" />
+  <image id="15" name="v11_frame15.jpg" width="1280" height="720" />
+  <image id="16" name="v11_frame16.jpg" width="1280" height="720" />
+  <image id="17" name="v11_frame17.jpg" width="1280" height="720" />
+  <image id="18" name="v11_frame18.jpg" width="1280" height="720">
+    <box label="traffic_light" xtl="768.43" ytl="449.20" xbr="790.57" ybr="471.56" occluded="0" source="auto" />
+  </image>
+  <image id="19" name="v11_frame19.jpg" width="1280" height="720" />
+</annotations>
