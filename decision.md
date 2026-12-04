@@ -2,7 +2,7 @@
 
 ## Memo (5 dòng)
 
-1. **Nhóm:** 2A202603116 · **Guideline:** v1 (nhóm chốt áp dụng; 4 form đã soạn, coach xác nhận sau hạn) · **Ngày:** 04/12/2026 · **Dữ liệu:** 10 clip / 200 frame (loại nguồn chưa xác nhận: `sources.csv` thiếu nguồn và giấy phép ở 10/10 clip)
+1. **Nhóm:** 2A202603116 · **Guideline:** v1 (nhóm chốt áp dụng; 4 form nộp trong repo do không có link Google Form) · **Ngày:** 04/12/2026 · **Dữ liệu:** 10 clip / 200 frame (loại nguồn chưa xác nhận: `sources.csv` thiếu nguồn và giấy phép ở 10/10 clip)
 2. **Mẫu kiểm:** 62 nhãn (track, 8 clip riêng, sau rework) · **lỗi nặng:** 0 (ngoài QCD-25) · **lỗi chính:** 0/62 = **0 %** (lần 1, trước rework: 14/63 = 22,2 %) · **lỗi nhẹ:** 3 · **lỗi dữ liệu (QCD):** QCD-25 10/10 clip, QCD-26 1, QCD-27 0
 3. **Đồng thuận (2 overlap clip):** F1 0,60 → 0,67 (v05), 0,34 → 0,39 (v06); kappa 0,67 → 0,83, 0,38 → 0,56; ID switch 3 → 0, 1 → 0 (3 cặp đo được ở cả hai vòng); F1 so với team-gold trung bình 0,65
 4. **Quyết định: Hold**. Lý do: QCD-25 thiếu nguồn và giấy phép ở 10/10 clip (quy tắc 2). Lỗi chính đã giảm từ 22,2 % xuống 0 % sau rework, nên không còn lý do Rework. Điền xong nguồn hợp lệ thì chuyển sang Release.
@@ -17,7 +17,7 @@
 | 1 | Mẫu < 60 nhãn → kiểm thêm | 62 track (v07 3, v08 12, v09 13, v10 11, v11 7, v12 1, v13 9, v14 6) | Đạt |
 | 2 | ≥ 1 lỗi nặng → Rework; riêng QCD-25 thiếu thông tin → Hold | QCD-25: 10/10 clip thiếu `video_file`, `source_type`, `url_or_owner`, `licence_or_consent`, `start_time` | **Hold** |
 | 3 | Lỗi chính > 5 % → Rework | 0/62 = 0 % | Đạt |
-| 4 | Còn ca chờ coach duyệt → Hold | Không có coach ngoài giờ học (23h, hạn 0h): lead chốt áp dụng v1, gửi form để coach xác nhận sau. 5 ca `nghi_van` (biển tên đường E08 × 2, phạm vi drivable v07, v08, đèn nhìn nghiêng v14) xử lý theo v1, ghi trong `qc2_sheet.csv` | Nhóm tự quyết, không chặn |
+| 4 | Còn ca chờ coach duyệt → Hold | Không có coach ngoài giờ học (23h, hạn 0h): lead chốt áp dụng v1, 4 form nộp trong `cr_forms_submit.md` (không có link Google Form). 5 ca `nghi_van` (biển tên đường E08 × 2, phạm vi drivable v07, v08, đèn nhìn nghiêng v14) xử lý theo v1, ghi trong `qc2_sheet.csv` | Nhóm tự quyết, không chặn |
 
 **Release khi:** `sources.csv` đủ nguồn hợp lệ. Nếu sau này coach Reject form nào thì sửa lại nhãn liên quan và kiểm lại.
 

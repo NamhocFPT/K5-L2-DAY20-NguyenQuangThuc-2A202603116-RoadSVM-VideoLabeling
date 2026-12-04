@@ -76,11 +76,11 @@ Gộp đề xuất của cả nhóm: `cr_forms_draft.md` (Thắng CR-01…05, Na
 
 ## Theo dõi kết quả gửi (điền sau khi gửi)
 
-Gửi lúc ngoài giờ học (04/12/2026, sau 23h): coach duyệt sau hạn nộp. Trong lúc chờ, nhóm áp dụng theo quyết định của lead (xem `changelog.md`).
+**04/12/2026, 23h:** tài liệu lớp không có link Google Form, ngoài giờ học không liên hệ được coach. Nhóm nộp 4 form ưu tiên **trong file này** (đủ các cột của Form lớp), `cr_id` dùng mã nhóm `CR-2A202603116-xx`. Ảnh bằng chứng đã làm mờ nằm ở `cr_evidence/`. Khi có link, Guideline owner chép nguyên văn lên Google Form và ghi thêm mã Form sinh ra.
 
 | Mã nhóm | `cr_id` thật (Form sinh) | Người gửi | Ngày giờ | Coach: Approve / Reject / Need info | Ghi chú coach |
 | --- | --- | --- | --- | --- | --- |
-| CR-05 | | | | | |
-| CR-02 | | | | | |
-| CR-01 | | | | | |
-| CR-08 | | | | | |
+| CR-05 | CR-2A202603116-05 (mã nhóm) | Nguyễn Quốc Thắng | 04/12/2026 23h, nộp trong repo | Chưa có (ngoài giờ học) | Ảnh: `cr_evidence/CR-05_v06_f10_drivable.jpg` |
+| CR-02 | CR-2A202603116-02 (mã nhóm) | Nguyễn Quốc Thắng | 04/12/2026 23h, nộp trong repo | Chưa có (ngoài giờ học) | Ảnh: `cr_evidence/CR-02_v06_f0_bien_chung_cot.jpg` |
+| CR-01 | CR-2A202603116-01 (mã nhóm) | Nguyễn Quốc Thắng | 04/12/2026 23h, nộp trong repo | Chưa có (ngoài giờ học) | Ảnh: `cr_evidence/CR-01_v05_f10_den_bien_nho.jpg` |
+| CR-08 | CR-2A202603116-08 (mã nhóm) | Nguyễn Quốc Thắng | 04/12/2026 23h, nộp trong repo | Chưa có (ngoài giờ học) | Ảnh: `cr_evidence/CR-08_v14_f10_drivable_khoet.jpg` |
