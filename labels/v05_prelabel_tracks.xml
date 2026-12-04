@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>v05</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <labels>
+        <label><name>lane</name><type>polyline</type><attributes>
+          <attribute><name>style</name><mutable>False</mutable><input_type>select</input_type><default_value>unknown</default_value><values>solid
+  dashed
+  double_solid
+  solid_dashed
+  unknown</values></attribute>
+          <attribute><name>color</name><mutable>False</mutable><input_type>select</input_type><default_value>unknown</default_value><values>white
+  yellow
+  unknown</values></attribute></attributes></label>
+        <label><name>crosswalk</name><type>polygon</type><attributes></attributes></label>
+        <label><name>drivable</name><type>polygon</type><attributes></attributes></label>
+        <label><name>traffic_light</name><type>rectangle</type><attributes>
+          <attribute><name>color</name><mutable>True</mutable><input_type>select</input_type><default_value>unknown</default_value><values>red
+  yellow
+  green
+  unknown</values></attribute></attributes></label>
+        <label><name>traffic_sign</name><type>rectangle</type><attributes>
+          <attribute><name>group</name><mutable>False</mutable><input_type>select</input_type><default_value>unknown</default_value><values>prohibitory
+  warning
+  mandatory
+  informatory
+  auxiliary
+  unknown</values></attribute></attributes></label>
+      </labels>
+      <original_size><width>1280</width><height>720</height></original_size>
+    </task>
+  </meta>
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" z_order="0" xtl="430.00" ytl="78.00" xbr="462.00" ybr="160.00"><attribute name="color">green</attribute></box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" z_order="0" xtl="395.00" ytl="18.00" xbr="429.00" ybr="112.00"><attribute name="color">green</attribute></box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" z_order="0" xtl="353.00" ytl="0.00" xbr="386.00" ybr="56.00"><attribute name="color">green</attribute></box>
+    <box frame="3" keyframe="1" outside="1" occluded="0" z_order="0" xtl="353.00" ytl="0.00" xbr="386.00" ybr="56.00"><attribute name="color">green</attribute></box>
+  </track>
+  <track id="1" label="crosswalk" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" z_order="0" points="175.00,700.00;330.00,603.00;1000.00,603.00;1140.00,700.00"></polygon>
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" z_order="0" points="240.00,720.00;290.00,690.00;1120.00,690.00;1150.00,720.00"></polygon>
+    <polygon frame="4" keyframe="1" outside="1" occluded="0" z_order="0" points="240.00,720.00;290.00,690.00;1120.00,690.00;1150.00,720.00"></polygon>
+  </track>
+  <track id="2" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" z_order="0" points="660.00,500.00;620.00,560.00;585.00,605.00"><attribute name="style">dashed</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" z_order="0" points="625.00,505.00;590.00,580.00;540.00,690.00"><attribute name="style">dashed</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" z_order="0" points="660.00,490.00;600.00,580.00;535.00,670.00"><attribute name="style">dashed</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" z_order="0" points="640.00,500.00;590.00,600.00;505.00,710.00"><attribute name="style">dashed</attribute><attribute name="color">white</attribute></polyline>
+  </track>
+  <track id="3" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" z_order="0" points="745.00,500.00;820.00,550.00;900.00,600.00"><attribute name="style">solid</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" z_order="0" points="765.00,505.00;890.00,600.00;1020.00,700.00"><attribute name="style">solid</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" z_order="0" points="760.00,480.00;900.00,580.00;1110.00,720.00"><attribute name="style">solid</attribute><attribute name="color">white</attribute></polyline>
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" z_order="0" points="770.00,505.00;920.00,600.00;1100.00,720.00"><attribute name="style">solid</attribute><attribute name="color">white</attribute></polyline>
+  </track>
+  <track id="4" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" z_order="0" points="0.00,720.00;0.00,610.00;320.00,580.00;560.00,505.00;740.00,485.00;800.00,490.00;1280.00,610.00;1280.00,720.00"></polygon>
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" z_order="0" points="0.00,720.00;180.00,615.00;550.00,520.00;730.00,490.00;790.00,492.00;1280.00,640.00;1280.00,720.00"></polygon>
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" z_order="0" points="0.00,720.00;0.00,650.00;420.00,555.00;560.00,490.00;780.00,470.00;880.00,490.00;1280.00,610.00;1280.00,720.00"></polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" z_order="0" points="0.00,720.00;0.00,600.00;450.00,530.00;640.00,490.00;800.00,488.00;1280.00,610.00;1280.00,720.00"></polygon>
+  </track>
+</annotations>
