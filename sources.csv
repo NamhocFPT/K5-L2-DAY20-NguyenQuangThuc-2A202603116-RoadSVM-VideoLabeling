@@ -1,0 +1,11 @@
+clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
+v05,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"New York, Hoa Kỳ",CẦN BỔ SUNG,vạch rõ,ngày,yes,"Chữ BUS ONLY trên mặt đường (không phải vạch làn)"
+v06,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"TP. Hồ Chí Minh",CẦN BỔ SUNG,giao lộ có đèn,ngày,yes,"Nhiều xe máy che mặt đường"
+v07,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"Hà Nội",CẦN BỔ SUNG,hẻm–vạch mờ,ngày,,"Thấy táp-lô xe ở mép dưới: vùng không gán"
+v08,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"Wilmington, Delaware, Hoa Kỳ",CẦN BỔ SUNG,giao lộ có đèn,ngày,,"Chữ in đè 2 góc (WILMINGTON DELAWARE, DS NEVADA): vùng không gán (loại D)"
+v09,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"Wilmington, Delaware, Hoa Kỳ",CẦN BỔ SUNG,vạch rõ,ngày,,"Cùng video gốc với v08; chữ in đè 2 góc (WILMINGTON DELAWARE, DS NEVADA): vùng không gán (loại D)"
+v10,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"I-295, New Castle County, Delaware, Hoa Kỳ",CẦN BỔ SUNG,nhiều biển,ngày,,"Chữ in đè 'I-295 - New Castle County, DE' và logo khiên 295 góc dưới trái: vùng không gán (loại D)"
+v11,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,CẦN BỔ SUNG,CẦN BỔ SUNG,vạch rõ,đêm,,"Cao tốc; vạch ngoài cùng không được đèn pha chiếu tới (style unknown)"
+v12,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"Việt Nam (hẻm chợ)",CẦN BỔ SUNG,hẻm–vạch mờ,ngày,,"Video gốc 476p (độ phân giải thấp); dải phản chiếu táp-lô ở mép dưới: vùng không gán"
+v13,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"TP. Hồ Chí Minh",CẦN BỔ SUNG,nhiều biển,"đêm, mưa",,"Cần gạt nước che f3–f5 (tính là bị che, bật occluded)"
+v14,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,CẦN BỔ SUNG,,"Hà Nội",CẦN BỔ SUNG,giao lộ có đèn,đêm,,"Xe máy che mặt đường f12–f19; quầng sáng đèn pha"
