@@ -6,9 +6,21 @@
 **Người kiểm tra:**  
 **Phạm vi:** 10 clip giao thông Việt Nam, mỗi clip 20 frame liên tiếp.
 
-## 1. Các lớp nhãn được chọn
+## 1. Các lớp nhãn theo đề bài
 
-Nhóm chọn 5 lớp chính:
+Guideline Road v2.0 có 9 lớp phần tử đường được phép gán:
+
+1. `lane`: vạch làn, vẽ polyline.
+2. `road_curb`: mép đường.
+3. `crosswalk`: vạch qua đường.
+4. `drivable`: vùng xe chạy được, vẽ polygon.
+5. `traffic_light`: đèn giao thông, vẽ bounding box và thuộc tính màu.
+6. `traffic_sign`: biển báo giao thông, vẽ bounding box và thuộc tính nhóm biển.
+7. `stop_line`: vạch dừng.
+8. `road_arrow`: mũi tên trên mặt đường.
+9. `road_text`: chữ trên mặt đường.
+
+Theo yêu cầu của lab, nhóm chọn 5 lớp chính để thực hiện trong Round 1 và Round 2:
 
 1. `drivable`: vùng mặt đường xe có thể chạy, vẽ polygon.
 2. `lane`: vạch phân làn hoặc đường kẻ làn, vẽ polyline.
@@ -16,7 +28,9 @@ Nhóm chọn 5 lớp chính:
 4. `traffic_sign`: biển báo giao thông, vẽ bounding box và ghi nhóm biển nếu nhận diện được.
 5. `crosswalk`: vạch qua đường, vẽ theo quy định của CVAT.
 
-Lý do chọn: các lớp này xuất hiện trực tiếp trong cảnh giao thông Việt Nam và phù hợp để đánh giá ID switch, flicker và độ ổn định của nhãn video.
+Các lớp chưa chọn trong v0 là `road_curb`, `stop_line`, `road_arrow` và `road_text`; không gán các lớp này trong task của nhóm nếu chưa có quyết định cập nhật guideline.
+
+Lý do chọn: 5 lớp được chọn xuất hiện trực tiếp trong cảnh giao thông Việt Nam và phù hợp để đánh giá ID switch, flicker và độ ổn định của nhãn video.
 
 ## 2. Quy tắc chung
 
