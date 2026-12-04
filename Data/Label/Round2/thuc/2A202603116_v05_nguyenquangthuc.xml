@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>v05</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#fafa37</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double_solid
+solid_dashed
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#ff9b3d</color>
+          <type>polygon</type>
+          <attributes />
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#33ddff</color>
+          <type>polygon</type>
+          <attributes />
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#ff3333</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#3d3df5</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>prohibitory
+warning
+mandatory
+informatory
+auxiliary
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1032.55,719.00;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;209.95,642.81;221.97,692.21;229.13,719.00" z_order="0" />
+    <polygon frame="1" keyframe="1" outside="0" occluded="0" points="1035.73,719.00;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;230.47,636.51;235.10,647.61;242.71,694.94;247.49,713.47;250.14,719.00" z_order="0" />
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="1038.90,718.03;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;250.98,630.20;260.25,652.40;263.46,697.67;265.84,706.93;271.16,719.00" z_order="0" />
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" points="1042.08,717.05;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;271.50,623.90;285.40,657.20;284.20,700.40;292.17,719.00" z_order="0" />
+    <polygon frame="4" keyframe="1" outside="0" occluded="0" points="1045.25,716.07;815.05,548.41;789.74,530.53;777.08,521.59;627.13,532.29;502.24,532.29;294.77,611.23;310.23,653.53;307.87,706.93;313.18,719.00" z_order="0" />
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="1048.43,715.08;815.05,548.41;802.39,539.47;777.08,521.59;627.13,532.29;502.24,532.29;318.03,598.57;335.07,649.87;331.53,713.47;334.19,719.00" z_order="0" />
+    <polygon frame="6" keyframe="1" outside="0" occluded="0" points="1051.60,714.10;815.05,548.41;777.08,521.59;627.13,532.29;502.24,532.29;341.30,585.90;359.90,646.20;355.20,719.00" z_order="0" />
+    <polygon frame="7" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;627.13,532.29;502.24,532.29;341.30,585.90;359.90,646.20;355.20,719.00" z_order="0" />
+    <polygon frame="8" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;509.00,520.70;384.10,571.80;401.40,630.90;391.20,719.00" z_order="0" />
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;516.15,520.30;500.10,525.58;399.68,597.20;412.65,641.53;382.83,719.00" z_order="0" />
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;523.30,519.90;491.20,530.45;415.25,622.60;423.90,652.15;374.45,718.35" z_order="0" />
+    <polygon frame="11" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;530.45,519.50;482.30,535.33;430.83,648.00;435.15,662.78;366.08,717.53" z_order="0" />
+    <polygon frame="12" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;827.40,541.80;794.10,518.70;630.20,523.70;537.60,519.10;473.40,540.20;446.40,673.40;357.70,716.70" z_order="0" />
+    <polygon frame="13" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;826.47,543.56;792.23,519.87;630.20,523.70;533.97,520.86;475.27,539.84;452.71,669.20;357.70,716.70" z_order="0" />
+    <polygon frame="14" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;825.54,545.31;790.36,521.04;630.20,523.70;530.34,522.61;477.14,539.49;459.03,665.00;357.70,716.70" z_order="0" />
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;824.61,547.07;788.49,522.21;630.20,523.70;526.71,524.37;479.01,539.13;465.34,660.80;357.70,716.70" z_order="0" />
+    <polygon frame="16" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;823.69,548.83;786.61,523.39;630.20,523.70;523.09,526.13;480.89,538.77;471.66,656.60;357.70,716.70" z_order="0" />
+    <polygon frame="17" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;822.76,550.59;784.74,524.56;630.20,523.70;519.46,527.89;482.76,538.41;477.97,652.40;357.70,716.70" z_order="0" />
+    <polygon frame="18" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;821.83,552.34;782.87,525.73;630.20,523.70;515.83,529.64;484.63,538.06;484.29,648.20;357.70,716.70" z_order="0" />
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="1071.50,718.80;820.90,554.10;781.00,526.90;630.20,523.70;512.20,531.40;486.50,537.70;490.60,644.00;357.70,716.70" z_order="0" />
+  </track>
+  <track id="1" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="907.20,608.25;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="0" points="944.40,636.08;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="981.60,663.90;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" points="1021.25,691.95;750.64,501.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="1060.90,719.00;755.90,506.20" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="1" outside="0" occluded="0" points="1073.90,719.00;750.64,501.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;745.38,496.58" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;784.20,508.90" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;765.90,496.70" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;765.20,498.30" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;764.50,499.90" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;763.80,501.50" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;763.10,503.10" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;761.99,503.76" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;760.87,504.41" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;759.76,505.07" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;758.64,505.73" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;757.53,506.39" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;756.41,507.04" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="1086.90,719.00;755.30,507.70" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </track>
+  <track id="2" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="584.05,604.99;638.03,533.01" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="0" points="574.62,625.44;639.26,534.25" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="565.20,645.90;640.50,535.50" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" points="538.95,682.95;640.33,533.38" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="512.70,719.00;640.15,531.25" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="1" outside="0" occluded="0" points="511.75,719.00;639.98,529.12" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="510.80,718.00;639.80,527.00" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="1" outside="0" occluded="0" points="510.80,718.00;638.25,526.40" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="510.80,718.00;636.70,525.80" z_order="0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+  </track>
+  <track id="3" label="crosswalk" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="217.20,681.50;1279.00,693.10;1279.00,624.90;790.60,604.13;167.70,616.00;200.42,626.03" z_order="0" />
+    <polygon frame="1" keyframe="1" outside="0" occluded="0" points="244.35,700.75;1279.00,706.55;1279.00,656.60;1279.00,650.85;790.60,628.42;235.90,636.30;212.20,636.90;228.56,641.92" z_order="0" />
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="271.50,719.00;1279.00,719.00;1279.00,688.30;1279.00,676.80;790.60,652.70;304.10,656.60;256.70,657.80" z_order="0" />
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" points="291.50,719.00;1279.00,719.00;1279.00,713.10;790.60,691.20;339.00,693.60;288.00,694.30" z_order="0" />
+    <polygon frame="4" keyframe="1" outside="1" occluded="0" points="291.50,719.00;1279.00,719.00;1279.00,713.10;790.60,691.20;339.00,693.60;288.00,694.30" z_order="0" />
+  </track>
+  <track id="4" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="432.15" ytl="78.82" xbr="462.56" ybr="154.83" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="1" occluded="0" xtl="432.15" ytl="78.82" xbr="462.56" ybr="154.83" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="5" label="traffic_light" source="manual">
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="393.60" ytl="25.40" xbr="423.57" ybr="112.40" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="1" occluded="0" xtl="393.60" ytl="25.40" xbr="423.57" ybr="112.40" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="6" label="traffic_light" source="manual">
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="346.50" ytl="0.00" xbr="384.58" ybr="58.91" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="1" occluded="0" xtl="346.50" ytl="0.00" xbr="384.58" ybr="58.91" z_order="0">
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+</annotations>
